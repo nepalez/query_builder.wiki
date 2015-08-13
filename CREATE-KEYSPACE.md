@@ -8,7 +8,7 @@ statement.to_s
 # => "CREATE KEYSPACE 'my_keyspace';"
 ```
 
-## Modifiers
+## Modifiers (Clauses)
 
 The statement supports modifiers:
 * `if_not_exists`
@@ -34,3 +34,7 @@ statement = CQLBuilder
 statement.to_s
 # => "CREATE KEYSPACE 'my_keyspace' WITH 'replication': {'class': 'NetworkTopologyStrategy', 'DC1': 1, 'DC2': 3} AND 'durable_writes': false;"
 ```
+
+## Operators
+
+The statement doesn't use operators.
