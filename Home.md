@@ -12,7 +12,7 @@
 * DROP INDEX
 * CREATE TYPE
 * ALTER TYPE
-* DROP TYPE
+* [DROP TYPE](https://github.com/nepalez/cql_builder/wiki/DROP-TYPE)
 * CREATE TRIGGER
 * DROP TRIGGER
 * INSERT
