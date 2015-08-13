@@ -4,6 +4,7 @@ Creates the AST for the ["DROP USER" CQL3 statement](https://cassandra.apache.or
 
 ```ruby
 statement = CQLBuilder.drop_user(:john)
+
 statement.to_s
 # => "DROP USER 'john';"
 ```
@@ -17,6 +18,7 @@ The statement supports modifiers:
 
 ```ruby
 statement = CQLBuilder.drop_user(:john).if_exists
+
 statement.to_s
 # => "DROP USER IF EXISTS 'john';"
 ```
