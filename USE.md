@@ -11,3 +11,7 @@ statement.to_s
 ## Modifiers (Clauses)
 
 The statement doesn't support modifiers.
+
+## Operators
+
+The statement doesn't use operators.
