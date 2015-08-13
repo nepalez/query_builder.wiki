@@ -4,6 +4,7 @@ Creates the AST for the ["DROP TYPE" CQL3 statement](https://cassandra.apache.or
 
 ```ruby
 statement = CQLBuilder.drop_type(:my_type)
+
 statement.to_s
 # => "DROP TYPE 'my_type';"
 ```
@@ -17,6 +18,7 @@ The statement supports modifiers:
 
 ```ruby
 statement = CQLBuilder.drop_type(:my_type).if_exists
+
 statement.to_s
 # => "DROP TYPE IF EXISTS 'my_type';"
 ```
