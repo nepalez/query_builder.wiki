@@ -4,6 +4,7 @@ Creates the AST for the ["DROP TABLE" CQL3 statement](https://cassandra.apache.o
 
 ```ruby
 statement = CQLBuilder.drop_table(:my_table)
+
 statement.to_s
 # => "DROP KEYSPACE 'my_table';"
 ```
@@ -18,6 +19,7 @@ The statement supports modifiers:
 
 ```ruby
 statement = CQLBuilder.drop_table(:my_table).if_exists
+
 statement.to_s
 # => "DROP TABLE IF EXISTS 'my_table';"
 ```
@@ -26,6 +28,7 @@ statement.to_s
 
 ```ruby
 statement = CQLBuilder.drop_table(:my_table).use(:my_keyspace)
+
 statement.to_s
 # => "DROP TABLE IF EXISTS 'my_keyspace'.'my_table';"
 ```
