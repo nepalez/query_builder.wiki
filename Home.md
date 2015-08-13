@@ -7,7 +7,7 @@
 * CREATE TABLE
 * ALTER TABLE
 * TRUNCATE
-* DROP TABLE
+* [DROP TABLE](https://github.com/nepalez/cql_builder/wiki/DROP-TABLE)
 * CREATE INDEX
 * DROP INDEX
 * CREATE TYPE
