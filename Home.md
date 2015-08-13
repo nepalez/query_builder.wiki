@@ -1,30 +1,30 @@
 ## Supported Statements
 
-* [CREATE KEYSPACE](https://github.com/nepalez/cql_builder/wiki/CREATE-KEYSPACE)
-* [USE](https://github.com/nepalez/cql_builder/wiki/USE)
 * [ALTER KEYSPACE](https://github.com/nepalez/cql_builder/wiki/ALTER-KEYSPACE)
-* [DROP KEYSPACE](https://github.com/nepalez/cql_builder/wiki/DROP-KEYSPACE)
-* CREATE TABLE
 * ALTER TABLE
-* TRUNCATE
-* [DROP TABLE](https://github.com/nepalez/cql_builder/wiki/DROP-TABLE)
-* CREATE INDEX
-* DROP INDEX
-* CREATE TYPE
 * ALTER TYPE
-* [DROP TYPE](https://github.com/nepalez/cql_builder/wiki/DROP-TYPE)
-* CREATE TRIGGER
-* DROP TRIGGER
-* INSERT
-* UPDATE
-* DELETE
-* BATCH
-* SELECT
-* CREATE USER
 * ALTER USER
+* BATCH
+* CREATE INDEX
+* [CREATE KEYSPACE](https://github.com/nepalez/cql_builder/wiki/CREATE-KEYSPACE)
+* CREATE TABLE
+* CREATE TRIGGER
+* CREATE TYPE
+* CREATE USER
+* DELETE
+* DROP INDEX
+* [DROP KEYSPACE](https://github.com/nepalez/cql_builder/wiki/DROP-KEYSPACE)
+* [DROP TABLE](https://github.com/nepalez/cql_builder/wiki/DROP-TABLE)
+* [DROP TYPE](https://github.com/nepalez/cql_builder/wiki/DROP-TYPE)
+* DROP TRIGGER
 * [DROP USER](https://github.com/nepalez/cql_builder/wiki/DROP-USER)
-* LIST USERS
 * GRANT PERMISSION
+* INSERT
+* LIST USERS
 * REVOKE PERMISSION
+* SELECT
+* TRUNCATE
+* [USE](https://github.com/nepalez/cql_builder/wiki/USE)
+* UPDATE
 
 ## Supported Operators
