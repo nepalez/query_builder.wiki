@@ -22,7 +22,7 @@
 * SELECT
 * CREATE USER
 * ALTER USER
-* DROP USER
+* [DROP USER](https://github.com/nepalez/cql_builder/wiki/DROP-USER)
 * LIST USERS
 * GRANT PERMISSION
 * REVOKE PERMISSION
