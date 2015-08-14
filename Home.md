@@ -25,7 +25,7 @@
 * [LIST USERS](https://github.com/nepalez/cql_builder/wiki/LIST-USERS)
 * REVOKE PERMISSION
 * SELECT
-* TRUNCATE
+* [TRUNCATE](https://github.com/nepalez/cql_builder/wiki/TRUNCATE)
 * [USE](https://github.com/nepalez/cql_builder/wiki/USE)
 * UPDATE
 
