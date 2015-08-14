@@ -20,7 +20,7 @@
 * [DROP USER](https://github.com/nepalez/cql_builder/wiki/DROP-USER)
 * GRANT PERMISSION
 * INSERT
-* LIST USERS
+* [LIST USERS](https://github.com/nepalez/cql_builder/wiki/LIST-USERS)
 * REVOKE PERMISSION
 * SELECT
 * TRUNCATE
