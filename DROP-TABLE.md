@@ -30,7 +30,7 @@ statement.to_s
 statement = CQLBuilder.drop_table(:my_table).use(:my_keyspace)
 
 statement.to_s
-# => "DROP TABLE IF EXISTS \"my_keyspace\".\"my_table\";"
+# => "DROP TABLE \"my_keyspace\".\"my_table\";"
 ```
 
 ## Operators
