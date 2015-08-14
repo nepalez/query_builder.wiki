@@ -6,7 +6,7 @@ Creates the AST for the ["DROP TYPE" CQL3 statement](https://cassandra.apache.or
 statement = CQLBuilder.drop_type(:my_type)
 
 statement.to_s
-# => "DROP TYPE 'my_type';"
+# => "DROP TYPE my_type;"
 ```
 
 ## Modifiers (Clauses)
@@ -20,7 +20,7 @@ The statement supports modifiers:
 statement = CQLBuilder.drop_type(:my_type).if_exists
 
 statement.to_s
-# => "DROP TYPE IF EXISTS 'my_type';"
+# => "DROP TYPE IF EXISTS my_type;"
 ```
 
 ## Operators
