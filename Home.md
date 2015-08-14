@@ -12,6 +12,7 @@
 * CREATE TYPE
 * CREATE USER
 * DELETE
+* DESCRIBE
 * DROP INDEX
 * [DROP KEYSPACE](https://github.com/nepalez/cql_builder/wiki/DROP-KEYSPACE)
 * [DROP TABLE](https://github.com/nepalez/cql_builder/wiki/DROP-TABLE)
@@ -20,6 +21,7 @@
 * [DROP USER](https://github.com/nepalez/cql_builder/wiki/DROP-USER)
 * GRANT PERMISSION
 * INSERT
+* LIST PERMISSIONS
 * [LIST USERS](https://github.com/nepalez/cql_builder/wiki/LIST-USERS)
 * REVOKE PERMISSION
 * SELECT
