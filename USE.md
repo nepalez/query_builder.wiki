@@ -6,7 +6,7 @@ Creates the AST for the ["USE" CQL3 statement](https://cassandra.apache.org/doc/
 statement = CQLBuilder.use(:my_keyspace)
 
 statement.to_s
-# => "USE 'my_keyspace';"
+# => "USE \"my_keyspace\";"
 ```
 
 ## Modifiers (Clauses)
