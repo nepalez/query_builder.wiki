@@ -3,7 +3,7 @@
 * [ALTER KEYSPACE](https://github.com/nepalez/cql_builder/wiki/ALTER-KEYSPACE)
 * ALTER TABLE
 * ALTER TYPE
-* ALTER USER
+* [ALTER USER](https://github.com/nepalez/cql_builder/wiki/ALTER-USER)
 * BATCH
 * CREATE INDEX
 * [CREATE KEYSPACE](https://github.com/nepalez/cql_builder/wiki/CREATE-KEYSPACE)
