@@ -6,7 +6,7 @@ Creates the AST for the ["DROP USER" CQL3 statement](https://cassandra.apache.or
 statement = CQLBuilder.drop_user(:john)
 
 statement.to_s
-# => "DROP USER john;"
+# => "DROP USER \"john\";"
 ```
 
 ## Modifiers (Clauses)
@@ -20,7 +20,7 @@ The statement supports modifiers:
 statement = CQLBuilder.drop_user(:john).if_exists
 
 statement.to_s
-# => "DROP USER IF EXISTS john;"
+# => "DROP USER IF EXISTS \"john\";"
 ```
 
 ## Operators
