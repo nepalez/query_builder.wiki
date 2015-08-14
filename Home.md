@@ -10,7 +10,7 @@
 * CREATE TABLE
 * CREATE TRIGGER
 * CREATE TYPE
-* CREATE USER
+* [CREATE USER](https://github.com/nepalez/cql_builder/wiki/CREATE-USER)
 * DELETE
 * DESCRIBE
 * DROP INDEX
