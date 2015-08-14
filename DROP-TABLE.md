@@ -27,10 +27,10 @@ statement.to_s
 ### use
 
 ```ruby
-statement = CQLBuilder.drop_table(:my_table).use(:my_keyspace)
+statement = CQLBuilder.drop_table(:my_table).use(:my_table)
 
 statement.to_s
-# => "DROP TABLE \"my_keyspace\".\"my_table\";"
+# => "DROP TABLE \"my_table\".\"my_table\";"
 ```
 
 ## Operators
