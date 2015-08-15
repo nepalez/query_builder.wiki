@@ -3,24 +3,24 @@ Creates the AST for the ["TRUNCATE" CQL3 statement](https://cassandra.apache.org
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.truncate(:my_table)
+statement = CQLBuilder.truncate(:species)
 
 statement.to_s
-# => "TRUNCATE \"my_table\";"
+# => "TRUNCATE species;"
 ```
 
 ## Modifiers (Clauses)
 
 The statement supports modifiers:
-* `use(:my_keyspace)`
+* `use(:keyspace)`
 
-### use
+### #use
 
 ```ruby
-statement = CQLBuilder.truncate(:my_table).use(:my_keyspace)
+statement = CQLBuilder.truncate(:species).use(:wwf)
 
 statement.to_s
-# => "TRUNCATE \"my_keyspace\".\"my_table\";"
+# => "TRUNCATE wwf.species;"
 ```
 
 ## Operators
