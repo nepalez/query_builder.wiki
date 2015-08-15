@@ -3,10 +3,10 @@ Creates the AST for the ["CREATE KEYSPACE" CQL3 statement](https://cassandra.apa
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.create_keyspace(:wtf)
+statement = CQLBuilder.create_keyspace(:wwf)
 
 statement.to_s
-# => "CREATE KEYSPACE wtf;"
+# => "CREATE KEYSPACE wwf;"
 ```
 
 ## Modifiers (Clauses)
@@ -20,22 +20,22 @@ The modifiers can be applied many times at any order.
 ### #if_not_exists
 
 ```ruby
-statement = CQLBuilder.create_keyspace(:wtf).if_not_exists
+statement = CQLBuilder.create_keyspace(:wwf).if_not_exists
 
 statement.to_s
-# => "CREATE KEYSPACE IF NOT EXISTS wtf;"
+# => "CREATE KEYSPACE IF NOT EXISTS wwf;"
 ```
 
 ### #with
 
 ```ruby
 statement = CQLBuilder
-  .create_keyspace(:wtf)
+  .create_keyspace(:wwf)
   .with(replication: { class: :NetworkTopologyStrategy, DC1: 1, DC2: 3 })
   .with(durable_writes: false)
 
 statement.to_s
-# => "CREATE KEYSPACE wtf WITH replication: {'class': 'NetworkTopologyStrategy', 'DC1': 1, 'DC2': 3} AND durable_writes: false;"
+# => "CREATE KEYSPACE wwf WITH replication: {'class': 'NetworkTopologyStrategy', 'DC1': 1, 'DC2': 3} AND durable_writes: false;"
 ```
 
 ## Operators
