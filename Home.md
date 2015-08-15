@@ -7,7 +7,7 @@
 * BATCH
 * CREATE INDEX
 * [CREATE KEYSPACE](https://github.com/nepalez/cql_builder/wiki/CREATE-KEYSPACE)
-* CREATE TABLE
+* [CREATE TABLE](https://github.com/nepalez/cql_builder/wiki/CREATE-TABLE)
 * CREATE TRIGGER
 * CREATE TYPE
 * [CREATE USER](https://github.com/nepalez/cql_builder/wiki/CREATE-USER)
