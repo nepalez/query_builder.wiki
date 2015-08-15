@@ -5,6 +5,7 @@
 * ALTER TYPE
 * [ALTER USER](https://github.com/nepalez/cql_builder/wiki/ALTER-USER)
 * BATCH
+* CREATE FUNCTION
 * CREATE INDEX
 * [CREATE KEYSPACE](https://github.com/nepalez/cql_builder/wiki/CREATE-KEYSPACE)
 * [CREATE TABLE](https://github.com/nepalez/cql_builder/wiki/CREATE-TABLE)
