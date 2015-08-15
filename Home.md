@@ -12,7 +12,6 @@
 * [CREATE TYPE](https://github.com/nepalez/cql_builder/wiki/CREATE-TYPE)
 * [CREATE USER](https://github.com/nepalez/cql_builder/wiki/CREATE-USER)
 * DELETE
-* DESCRIBE
 * [DROP INDEX](https://github.com/nepalez/cql_builder/wiki/DROP-INDEX)
 * [DROP KEYSPACE](https://github.com/nepalez/cql_builder/wiki/DROP-KEYSPACE)
 * [DROP TABLE](https://github.com/nepalez/cql_builder/wiki/DROP-TABLE)
