@@ -6,7 +6,7 @@ Creates the AST for the ["ALTER KEYSPACE" CQL3 statement](https://cassandra.apac
 statement = CQLBuilder.alter_keyspace(:my_keyspace)
 
 statement.to_s
-# => "ALTER KEYSPACE \"my_keyspace\";"
+# => "ALTER KEYSPACE my_keyspace;"
 ```
 
 ## Modifiers (Clauses)
@@ -25,7 +25,7 @@ statement = CQLBuilder
   .with(durable_writes: false)
 
 statement.to_s
-# => "ALTER KEYSPACE \"my_keyspace\" WITH \"replication\": {'class': 'NetworkTopologyStrategy', 'DC1': 1, 'DC2': 3} AND \"durable_writes\": false;"
+# => "ALTER KEYSPACE my_keyspace WITH replication: {'class': 'NetworkTopologyStrategy', 'DC1': 1, 'DC2': 3} AND durable_writes: false;"
 ```
 
 ## Operators
