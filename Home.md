@@ -9,6 +9,7 @@
 * CREATE FUNCTION
 * CREATE INDEX
 * [CREATE KEYSPACE](https://github.com/nepalez/cql_builder/wiki/CREATE-KEYSPACE)
+* CREATE ROLE
 * [CREATE TABLE](https://github.com/nepalez/cql_builder/wiki/CREATE-TABLE)
 * CREATE TRIGGER
 * [CREATE TYPE](https://github.com/nepalez/cql_builder/wiki/CREATE-TYPE)
