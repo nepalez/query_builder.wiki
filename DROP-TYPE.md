@@ -1,26 +1,36 @@
-Creates the AST for the ["DROP TYPE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#dropTypeStmt).
+Creates the AST for the ["DROP TRIGGER" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#dropTriggerStmt).
 
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.drop_type(:species)
+statement = CQLBuilder.drop_trigger(:updateSpecies)
 
 statement.to_s
-# => "DROP TYPE species;"
+# => "DROP TRIGGER updateSpecies;"
 ```
 
 ## Modifiers (Clauses)
 
 The statement supports modifiers:
 * `if_exists`
+* `on(table)`
 
 ### #if_exists
 
 ```ruby
-statement = CQLBuilder.drop_type(:species).if_exists
+statement = CQLBuilder.drop_trigger(:updateSpecies).if_exists
 
 statement.to_s
-# => "DROP TYPE IF EXISTS species;"
+# => "DROP TRIGGER IF EXISTS updateSpecies;"
+```
+
+### #on
+
+```ruby
+statement = CQLBuilder.drop_trigger(:updateSpecies).on(:species)
+
+statement.to_s
+# => "DROP TRIGGER updateSpecies ON species;"
 ```
 
 ## Operators
