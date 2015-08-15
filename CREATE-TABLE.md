@@ -57,7 +57,8 @@ Use operators:
 * `cql_map[:type, :type]`, `cql_set[:type]`, and `cql_list[:type]` for CQL collection types.
 
 ```ruby
-statement = CQLBuilder.create_table(:species).column(:families, cql_set[:text])
+statement = CQLBuilder.create_table(:species)
+  .column(:families, cql_set[:text])
 
 statement.to_s
 # => "CREATE TABLE species (families SET<text>);"
