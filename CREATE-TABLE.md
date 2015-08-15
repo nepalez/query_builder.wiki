@@ -34,10 +34,10 @@ statement.to_s
 ### #use
 
 ```ruby
-statement = CQLBuilder.create_table(:species).use(:wtf)
+statement = CQLBuilder.create_table(:species).use(:wwf)
 
 statement.to_s
-# => "CREATE TABLE wtf.species ();"
+# => "CREATE TABLE wwf.species ();"
 ```
 
 ### #column
