@@ -17,7 +17,7 @@
 * [DROP KEYSPACE](https://github.com/nepalez/cql_builder/wiki/DROP-KEYSPACE)
 * [DROP TABLE](https://github.com/nepalez/cql_builder/wiki/DROP-TABLE)
 * [DROP TYPE](https://github.com/nepalez/cql_builder/wiki/DROP-TYPE)
-* DROP TRIGGER
+* [DROP TRIGGER](https://github.com/nepalez/cql_builder/wiki/DROP-TRIGGER)
 * [DROP USER](https://github.com/nepalez/cql_builder/wiki/DROP-USER)
 * GRANT PERMISSION
 * INSERT
