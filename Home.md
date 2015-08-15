@@ -1,6 +1,7 @@
 ## Supported Statements
 
 * [ALTER KEYSPACE](https://github.com/nepalez/cql_builder/wiki/ALTER-KEYSPACE)
+* ALTER ROLE
 * ALTER TABLE
 * ALTER TYPE
 * [ALTER USER](https://github.com/nepalez/cql_builder/wiki/ALTER-USER)
@@ -16,6 +17,7 @@
 * [CREATE USER](https://github.com/nepalez/cql_builder/wiki/CREATE-USER)
 * DELETE
 * DROP AGGREGATE
+* DROP FUNCTION
 * [DROP INDEX](https://github.com/nepalez/cql_builder/wiki/DROP-INDEX)
 * [DROP KEYSPACE](https://github.com/nepalez/cql_builder/wiki/DROP-KEYSPACE)
 * DROP ROLE
