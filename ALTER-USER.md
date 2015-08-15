@@ -6,7 +6,7 @@ Creates the AST for the ["ALTER USER" CQL3 statement](https://cassandra.apache.o
 statement = CQLBuilder.alter_user(:andrew)
 
 statement.to_s
-# => "ALTER USER \"andrew\";"
+# => "ALTER USER andrew;"
 ```
 
 ## Modifiers (Clauses)
@@ -17,29 +17,29 @@ The statement supports modifiers:
 
 The modifiers can be applied many times at any order.
 
-### with_password
+### #with_password
 
 ```ruby
 statement = CQLBuilder.alter_user(:andrew).with_password(:foo)
 
 statement.to_s
-# => "ALTER USER \"andrew\" WITH PASSWORD 'foo';"
+# => "ALTER USER andrew WITH PASSWORD 'foo';"
 ```
 
-### superuser
+### #superuser
 
 ```ruby
 statement = CQLBuilder.alter_user(:andrew).superuser
 
 statement.to_s
-# => "ALTER USER \"andrew\" SUPERUSER;"
+# => "ALTER USER andrew SUPERUSER;"
 ```
 
 ```ruby
 statement = CQLBuilder.alter_user(:andrew).superuser(false)
 
 statement.to_s
-# => "ALTER USER \"andrew\" NOSUPERUSER;"
+# => "ALTER USER andrew NOSUPERUSER;"
 ```
 
 ## Operators
