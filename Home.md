@@ -15,8 +15,10 @@
 * [CREATE TYPE](https://github.com/nepalez/cql_builder/wiki/CREATE-TYPE)
 * [CREATE USER](https://github.com/nepalez/cql_builder/wiki/CREATE-USER)
 * DELETE
+* DROP AGGREGATE
 * [DROP INDEX](https://github.com/nepalez/cql_builder/wiki/DROP-INDEX)
 * [DROP KEYSPACE](https://github.com/nepalez/cql_builder/wiki/DROP-KEYSPACE)
+* DROP ROLE
 * [DROP TABLE](https://github.com/nepalez/cql_builder/wiki/DROP-TABLE)
 * [DROP TYPE](https://github.com/nepalez/cql_builder/wiki/DROP-TYPE)
 * [DROP TRIGGER](https://github.com/nepalez/cql_builder/wiki/DROP-TRIGGER)
