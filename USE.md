@@ -3,10 +3,10 @@ Creates the AST for the ["USE" CQL3 statement](https://cassandra.apache.org/doc/
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.use(:my_keyspace)
+statement = CQLBuilder.use(:wwf)
 
 statement.to_s
-# => "USE \"my_keyspace\";"
+# => "USE wwf;"
 ```
 
 ## Modifiers (Clauses)
