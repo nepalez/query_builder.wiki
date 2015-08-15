@@ -3,10 +3,10 @@ Creates the AST for the ["DROP KEYSPACE" CQL3 statement](https://cassandra.apach
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.drop_keyspace(:my_keyspace)
+statement = CQLBuilder.drop_keyspace(:wwf)
 
 statement.to_s
-# => "DROP KEYSPACE \"my_keyspace\";"
+# => "DROP KEYSPACE wwf;"
 ```
 
 ## Modifiers (Clauses)
@@ -14,13 +14,13 @@ statement.to_s
 The statement supports modifiers:
 * `if_exists`
 
-### if_exists
+### #if_exists
 
 ```ruby
-statement = CQLBuilder.drop_keyspace(:my_keyspace).if_exists
+statement = CQLBuilder.drop_keyspace(:wwf).if_exists
 
 statement.to_s
-# => "DROP KEYSPACE IF EXISTS \"my_keyspace\";"
+# => "DROP KEYSPACE IF EXISTS wwf;"
 ```
 
 ## Operators
