@@ -52,7 +52,16 @@ statement.to_s
 # => "CREATE TABLE species (name FROZEN <text>, number int, version int STATIC);"
 ```
 
-Use the `cql_frozen[:type]` operator to make a type frozen (notice square brackets).
+Use operators:
+* `cql_frozen[:type]` operator to make a type frozen (notice square brackets).
+* `cql_map[:type, :type]`, `cql_set[:type]`, and `cql_list[:type]` for CQL collection types.
+
+```ruby
+statement = CQLBuilder.create_table(:species).column(:families, cql_set[:text])
+
+statement.to_s
+# => "CREATE TABLE species (families SET<text>);"
+```
 
 ### #primary_key
 
@@ -118,6 +127,8 @@ statement.to_s
 ## Operators
 
 The statement uses operators:
-* `cql_frozen` in the `column` definition
-* `cql_composed` in the `primary_key` definition
-
+* `cql_frozen` in the `column` type definition
+* `cql_list` in the `column` type definition
+* `cql_set` in the `column` type definition
+* `cql_map` in the `column` type definition
+* `cql_composed` in the `primary_key` partition definition
