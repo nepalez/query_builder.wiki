@@ -3,10 +3,10 @@ Creates the AST for the ["DROP USER" CQL3 statement](https://cassandra.apache.or
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.drop_user(:john)
+statement = CQLBuilder.drop_user(:andrew)
 
 statement.to_s
-# => "DROP USER \"john\";"
+# => "DROP USER andrew;"
 ```
 
 ## Modifiers (Clauses)
@@ -14,13 +14,13 @@ statement.to_s
 The statement supports modifiers:
 * `if_exists`
 
-### if_exists
+### #if_exists
 
 ```ruby
-statement = CQLBuilder.drop_user(:john).if_exists
+statement = CQLBuilder.drop_user(:andrew).if_exists
 
 statement.to_s
-# => "DROP USER IF EXISTS \"john\";"
+# => "DROP USER IF EXISTS andrew;"
 ```
 
 ## Operators
