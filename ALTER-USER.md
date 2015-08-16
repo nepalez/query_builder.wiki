@@ -1,4 +1,4 @@
-Creates the AST for the ["ALTER USER" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#alterUserStmt).
+Builds an ["ALTER USER" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#alterUserStmt).
 
 ## Basic Usage
 
