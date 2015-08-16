@@ -1,4 +1,4 @@
-Creates the AST for the ["USE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#useStmt).
+Builds a ["USE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#useStmt).
 
 ## Basic Usage
 
