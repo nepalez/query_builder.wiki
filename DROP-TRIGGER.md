@@ -1,4 +1,4 @@
-Creates the AST for the ["DROP TRIGGER" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#dropTriggerStmt).
+Builds a ["DROP TRIGGER" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#dropTriggerStmt).
 
 ## Basic Usage
 
