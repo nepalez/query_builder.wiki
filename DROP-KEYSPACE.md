@@ -1,4 +1,4 @@
-Creates the AST for the ["DROP KEYSPACE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#dropKeyspaceStmt).
+Builds a ["DROP KEYSPACE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#dropKeyspaceStmt).
 
 ## Basic Usage
 
