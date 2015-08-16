@@ -1,4 +1,4 @@
-Creates the AST for the ["DROP INDEX" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#dropIndexStmt).
+Builds a ["DROP INDEX" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#dropIndexStmt).
 
 ## Basic Usage
 
