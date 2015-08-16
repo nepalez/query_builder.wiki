@@ -3,43 +3,35 @@ Creates the AST for the ["ALTER USER" CQL3 statement](https://cassandra.apache.o
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.alter_user(:andrew)
+statement = CQLBuilder.alter_user(:andrew, :foobar)
 
 statement.to_s
-# => "ALTER USER andrew;"
+# => "ALTER USER andrew WITH PASSWORD 'foobar';"
 ```
 
 ## Modifiers (Clauses)
 
 The statement supports modifiers:
-* `with_password(password)`
 * `superuser(true|false)`
 
 The modifiers can be applied many times at any order.
 
-### #with_password
-
-```ruby
-statement = CQLBuilder.alter_user(:andrew).with_password(:foo)
-
-statement.to_s
-# => "ALTER USER andrew WITH PASSWORD 'foo';"
-```
-
 ### #superuser
 
 ```ruby
-statement = CQLBuilder.alter_user(:andrew).superuser
+statement = CQLBuilder.alter_user(:andrew, :foobar)
+  .superuser
 
 statement.to_s
-# => "ALTER USER andrew SUPERUSER;"
+# => "ALTER USER andrew WITH PASSWORD 'foobar' SUPERUSER;"
 ```
 
 ```ruby
-statement = CQLBuilder.alter_user(:andrew).superuser(false)
+statement = CQLBuilder.alter_user(:andrew, :foobar)
+  .superuser(false)
 
 statement.to_s
-# => "ALTER USER andrew NOSUPERUSER;"
+# => "ALTER USER andrew WITH PASSWORD 'foobar' NOSUPERUSER;"
 ```
 
 ## Operators
