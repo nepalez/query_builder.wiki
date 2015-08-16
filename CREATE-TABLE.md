@@ -1,4 +1,4 @@
-Creates the AST for the ["CREATE TABLE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#createTableStmt).
+Builds a ["CREATE TABLE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#createTableStmt).
 
 ## Basic Usage
 
