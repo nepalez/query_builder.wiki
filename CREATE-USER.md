@@ -1,4 +1,4 @@
-Creates the AST for the ["CREATE USER" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#createUserStmt).
+Builds a ["CREATE USER" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#createUserStmt).
 
 ## Basic Usage
 
