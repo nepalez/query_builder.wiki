@@ -1,4 +1,4 @@
-Creates the AST for the ["DROP TABLE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#dropTableStmt).
+Builds a ["DROP TABLE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#dropTableStmt).
 
 ## Basic Usage
 
