@@ -33,6 +33,6 @@
 * SELECT
 * [TRUNCATE](https://github.com/nepalez/cql_builder/wiki/TRUNCATE)
 * [USE](https://github.com/nepalez/cql_builder/wiki/USE)
-* UPDATE
+* [UPDATE](https://github.com/nepalez/cql_builder/wiki/UPDATE)
 
 ## Supported Operators
