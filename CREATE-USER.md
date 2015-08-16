@@ -3,17 +3,16 @@ Creates the AST for the ["CREATE USER" CQL3 statement](https://cassandra.apache.
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.create_user(:andrew)
+statement = CQLBuilder.create_user(:andrew, :foobar)
 
 statement.to_s
-# => "CREATE USER andrew;"
+# => "CREATE USER andrew WITH PASSWORD 'foobar';"
 ```
 
 ## Modifiers (Clauses)
 
 The statement supports modifiers:
 * `if_not_exists`
-* `with_password(password)`
 * `superuser(true|false)`
 
 The modifiers can be applied many times at any order.
@@ -21,35 +20,29 @@ The modifiers can be applied many times at any order.
 ### #if_not_exists
 
 ```ruby
-statement = CQLBuilder.create_user(:andrew).if_not_exists
+statement = CQLBuilder.create_user(:andrew, :foobar)
+  .if_not_exists
 
 statement.to_s
-# => "CREATE USER IF NOT EXISTS andrew;"
-```
-
-### #with_password
-
-```ruby
-statement = CQLBuilder.create_user(:andrew).with_password(:foo)
-
-statement.to_s
-# => "CREATE USER andrew WITH PASSWORD 'foo';"
+# => "CREATE USER IF NOT EXISTS andrew WITH PASSWORD 'foobar';"
 ```
 
 ### #superuser
 
 ```ruby
-statement = CQLBuilder.create_user(:andrew).superuser
+statement = CQLBuilder.create_user(:andrew, :foobar)
+  .superuser
 
 statement.to_s
-# => "CREATE USER andrew SUPERUSER;"
+# => "CREATE USER andrew WITH PASSWORD 'foobar' SUPERUSER;"
 ```
 
 ```ruby
-statement = CQLBuilder.create_user(:andrew).superuser(false)
+statement = CQLBuilder.create_user(:andrew, :foobar)
+  .superuser(false)
 
 statement.to_s
-# => "CREATE USER andrew NOSUPERUSER;"
+# => "CREATE USER andrew WITH PASSWORD 'foobar' NOSUPERUSER;"
 ```
 
 ## Operators
