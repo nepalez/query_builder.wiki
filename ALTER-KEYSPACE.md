@@ -1,4 +1,4 @@
-Creates the AST for the ["ALTER KEYSPACE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#alterKeyspaceStmt).
+Builds an ["ALTER KEYSPACE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#alterKeyspaceStmt).
 
 ## Basic Usage
 
