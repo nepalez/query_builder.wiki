@@ -1,4 +1,4 @@
-Creates the AST for the ["CREATE TYPE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#createTypeStmt).
+Builds a ["CREATE TYPE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#createTypeStmt).
 
 ## Basic Usage
 
