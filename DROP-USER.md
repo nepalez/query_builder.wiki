@@ -1,4 +1,4 @@
-Creates the AST for the ["DROP USER" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#dropUserStmt).
+Builds a ["DROP USER" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#dropUserStmt).
 
 ## Basic Usage
 
