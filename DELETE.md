@@ -64,7 +64,7 @@ statement.to_s
 # => "DELETE FROM species WHERE name = 'Qiwi' AND state IN ('extinct', 'not_found') AND number < 1;"
 ```
 
-Use operators `cql_in`, `cql_lt`, `cql_gt`, `cql_lte`, `cql_gte`, `cql_eq` in the clause (notice round brackets in the operators).
+Use operators `cql_in`, `cql_lt`, `cql_gt`, `cql_lte`, `cql_gte` in the clause (notice round brackets in the operators).
 
 Use operator `cql_element` like in `values` modifier.
 
@@ -102,7 +102,6 @@ statement.to_s
 The statement uses operators:
 * `cql_element` in `values`, `if` and `where` modifiers
 * `cql_in` in `where` or `if` modifiers
-* `cql_eq` in `where` or `if` modifiers
 * `cql_lt` in `where` or `if` modifiers
 * `cql_gt` in `where` or `if` modifiers
 * `cql_lte` in `where` or `if` modifiers
