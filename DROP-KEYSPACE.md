@@ -3,7 +3,7 @@ Builds a ["DROP KEYSPACE" CQL3 statement](https://cassandra.apache.org/doc/cql3/
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.drop_keyspace(:wwf)
+statement = QueryBuilder::CQL.drop_keyspace(:wwf)
 
 statement.to_s
 # => "DROP KEYSPACE wwf;"
@@ -17,7 +17,7 @@ The statement supports modifiers:
 ### #if_exists
 
 ```ruby
-statement = CQLBuilder.drop_keyspace(:wwf).if_exists
+statement = QueryBuilder::CQL.drop_keyspace(:wwf).if_exists
 
 statement.to_s
 # => "DROP KEYSPACE IF EXISTS wwf;"

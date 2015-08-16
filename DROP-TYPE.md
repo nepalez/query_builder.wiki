@@ -3,7 +3,7 @@ Builds a ["DROP TYPE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.drop_type(:species)
+statement = QueryBuilder::CQL.drop_type(:species)
 
 statement.to_s
 # => "DROP TYPE species;"
@@ -17,7 +17,7 @@ The statement supports modifiers:
 ### #if_exists
 
 ```ruby
-statement = CQLBuilder.drop_type(:species).if_exists
+statement = QueryBuilder::CQL.drop_type(:species).if_exists
 
 statement.to_s
 # => "DROP TYPE IF EXISTS species;"

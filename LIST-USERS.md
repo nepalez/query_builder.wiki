@@ -3,7 +3,7 @@ Builds a ["LIST USERS" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.list_users
+statement = QueryBuilder::CQL.list_users
 
 statement.to_s
 # => "LIST USERS;"

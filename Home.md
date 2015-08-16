@@ -1,38 +1,38 @@
 ## Supported Statements
 
-* [ALTER KEYSPACE](https://github.com/nepalez/cql_builder/wiki/ALTER-KEYSPACE)
+* [ALTER KEYSPACE](https://github.com/nepalez/query_builder/wiki/ALTER-KEYSPACE)
 * ALTER ROLE
 * ALTER TABLE
 * ALTER TYPE
-* [ALTER USER](https://github.com/nepalez/cql_builder/wiki/ALTER-USER)
+* [ALTER USER](https://github.com/nepalez/query_builder/wiki/ALTER-USER)
 * BATCH
 * CREATE AGGREGATE
 * CREATE FUNCTION
 * CREATE INDEX
-* [CREATE KEYSPACE](https://github.com/nepalez/cql_builder/wiki/CREATE-KEYSPACE)
+* [CREATE KEYSPACE](https://github.com/nepalez/query_builder/wiki/CREATE-KEYSPACE)
 * CREATE ROLE
-* [CREATE TABLE](https://github.com/nepalez/cql_builder/wiki/CREATE-TABLE)
+* [CREATE TABLE](https://github.com/nepalez/query_builder/wiki/CREATE-TABLE)
 * CREATE TRIGGER
-* [CREATE TYPE](https://github.com/nepalez/cql_builder/wiki/CREATE-TYPE)
-* [CREATE USER](https://github.com/nepalez/cql_builder/wiki/CREATE-USER)
-* [DELETE](https://github.com/nepalez/cql_builder/wiki/DELETE)
+* [CREATE TYPE](https://github.com/nepalez/query_builder/wiki/CREATE-TYPE)
+* [CREATE USER](https://github.com/nepalez/query_builder/wiki/CREATE-USER)
+* [DELETE](https://github.com/nepalez/query_builder/wiki/DELETE)
 * DROP AGGREGATE
 * DROP FUNCTION
-* [DROP INDEX](https://github.com/nepalez/cql_builder/wiki/DROP-INDEX)
-* [DROP KEYSPACE](https://github.com/nepalez/cql_builder/wiki/DROP-KEYSPACE)
+* [DROP INDEX](https://github.com/nepalez/query_builder/wiki/DROP-INDEX)
+* [DROP KEYSPACE](https://github.com/nepalez/query_builder/wiki/DROP-KEYSPACE)
 * DROP ROLE
-* [DROP TABLE](https://github.com/nepalez/cql_builder/wiki/DROP-TABLE)
-* [DROP TYPE](https://github.com/nepalez/cql_builder/wiki/DROP-TYPE)
-* [DROP TRIGGER](https://github.com/nepalez/cql_builder/wiki/DROP-TRIGGER)
-* [DROP USER](https://github.com/nepalez/cql_builder/wiki/DROP-USER)
+* [DROP TABLE](https://github.com/nepalez/query_builder/wiki/DROP-TABLE)
+* [DROP TYPE](https://github.com/nepalez/query_builder/wiki/DROP-TYPE)
+* [DROP TRIGGER](https://github.com/nepalez/query_builder/wiki/DROP-TRIGGER)
+* [DROP USER](https://github.com/nepalez/query_builder/wiki/DROP-USER)
 * GRANT PERMISSION
 * INSERT
 * LIST PERMISSIONS
-* [LIST USERS](https://github.com/nepalez/cql_builder/wiki/LIST-USERS)
+* [LIST USERS](https://github.com/nepalez/query_builder/wiki/LIST-USERS)
 * REVOKE PERMISSION
 * SELECT
-* [TRUNCATE](https://github.com/nepalez/cql_builder/wiki/TRUNCATE)
-* [USE](https://github.com/nepalez/cql_builder/wiki/USE)
-* [UPDATE](https://github.com/nepalez/cql_builder/wiki/UPDATE)
+* [TRUNCATE](https://github.com/nepalez/query_builder/wiki/TRUNCATE)
+* [USE](https://github.com/nepalez/query_builder/wiki/USE)
+* [UPDATE](https://github.com/nepalez/query_builder/wiki/UPDATE)
 
 ## Supported Operators

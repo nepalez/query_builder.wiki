@@ -3,7 +3,7 @@ Builds a ["DROP INDEX" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.drop_index(:species)
+statement = QueryBuilder::CQL.drop_index(:species)
 
 statement.to_s
 # => "DROP INDEX species;"
@@ -18,7 +18,7 @@ The statement supports modifiers:
 ### #if_exists
 
 ```ruby
-statement = CQLBuilder.drop_index(:species).if_exists
+statement = QueryBuilder::CQL.drop_index(:species).if_exists
 
 statement.to_s
 # => "DROP INDEX IF EXISTS species;"
@@ -27,7 +27,7 @@ statement.to_s
 ### #use
 
 ```ruby
-statement = CQLBuilder.drop_index(:species).use(:wwf)
+statement = QueryBuilder::CQL.drop_index(:species).use(:wwf)
 
 statement.to_s
 # => "DROP INDEX wwf.species;"

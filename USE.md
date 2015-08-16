@@ -3,7 +3,7 @@ Builds a ["USE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#u
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.use(:wwf)
+statement = QueryBuilder::CQL.use(:wwf)
 
 statement.to_s
 # => "USE wwf;"

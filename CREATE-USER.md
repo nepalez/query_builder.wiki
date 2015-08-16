@@ -3,7 +3,7 @@ Builds a ["CREATE USER" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQ
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.create_user(:andrew, :foobar)
+statement = QueryBuilder::CQL.create_user(:andrew, :foobar)
 
 statement.to_s
 # => "CREATE USER andrew WITH PASSWORD 'foobar';"
@@ -20,7 +20,7 @@ The modifiers can be applied many times at any order.
 ### #if_not_exists
 
 ```ruby
-statement = CQLBuilder.create_user(:andrew, :foobar)
+statement = QueryBuilder::CQL.create_user(:andrew, :foobar)
   .if_not_exists
 
 statement.to_s
@@ -30,7 +30,7 @@ statement.to_s
 ### #superuser
 
 ```ruby
-statement = CQLBuilder.create_user(:andrew, :foobar)
+statement = QueryBuilder::CQL.create_user(:andrew, :foobar)
   .superuser
 
 statement.to_s
@@ -38,7 +38,7 @@ statement.to_s
 ```
 
 ```ruby
-statement = CQLBuilder.create_user(:andrew, :foobar)
+statement = QueryBuilder::CQL.create_user(:andrew, :foobar)
   .superuser(false)
 
 statement.to_s

@@ -3,7 +3,7 @@ Builds the ["UPDATE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.h
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.update(:species)
+statement = QueryBuilder::CQL.update(:species)
 
 statement.to_s
 # => "UPDATE species;"
@@ -24,7 +24,7 @@ The modifiers can be applied many times at any order.
 ### #use
 
 ```ruby
-statement = CQLBuilder.update(:species).use(:wwf)
+statement = QueryBuilder::CQL.update(:species).use(:wwf)
 
 statement.to_s
 # => "UPDATE wtf.species;"
@@ -33,7 +33,7 @@ statement.to_s
 ### #using
 
 ```ruby
-statement = CQLBuilder.update(:species)
+statement = QueryBuilder::CQL.update(:species)
   .using(ttl: 300, timestamp: 100009323)
 
 statement.to_s
@@ -43,7 +43,7 @@ statement.to_s
 ### #set
 
 ```ruby
-statement = CQLBuilder.update(:species)
+statement = QueryBuilder::CQL.update(:species)
   .set(:name, "tiger", weight: 300)
 
 statement.to_s
@@ -53,7 +53,7 @@ statement.to_s
 Use operator `cql_element[column, key]` to refer element of CLQ collection (notice square brackets):
 
 ```ruby
-statement = CQLBuilder.update(:species)
+statement = QueryBuilder::CQL.update(:species)
   .set(cql_element(:names, 1) => :cat)
 
 statement.to_s
@@ -63,7 +63,7 @@ statement.to_s
 Use operators `cql_inc` and `cql_dec` for incrementing/decrementing a counter (notice round brackets):
 
 ```ruby
-statement = CQLBuilder.update(:species)
+statement = QueryBuilder::CQL.update(:species)
   .set(number: cql_inc(15))
 
 statement.to_s
@@ -73,7 +73,7 @@ statement.to_s
 ### #where
 
 ```ruby
-statement = CQLBuilder.update(:species)
+statement = QueryBuilder::CQL.update(:species)
   .where(name: "cat", area: [:city, :suburbs])
   .where(number: gte(100))
 
@@ -88,7 +88,7 @@ Use operator `cql_element` just like in `set` modifier.
 ### #if
 
 ```ruby
-statement = CQLBuilder.update(:species)
+statement = QueryBuilder::CQL.update(:species)
   .if(name: "Qiwi", state: ["extinct", :not_found])
   .if(number: lt(1))
 
@@ -101,7 +101,7 @@ Use operators just like in `where` modifier.
 ### #if_exists
 
 ```ruby
-statement = CQLBuilder.update(:species).if_exists
+statement = QueryBuilder::CQL.update(:species).if_exists
 
 statement.to_s
 # => "UPDATE species IF EXISTS;"

@@ -3,7 +3,7 @@ Builds a ["TRUNCATE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.h
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.truncate(:species)
+statement = QueryBuilder::CQL.truncate(:species)
 
 statement.to_s
 # => "TRUNCATE species;"
@@ -17,7 +17,7 @@ The statement supports modifiers:
 ### #use
 
 ```ruby
-statement = CQLBuilder.truncate(:species).use(:wwf)
+statement = QueryBuilder::CQL.truncate(:species).use(:wwf)
 
 statement.to_s
 # => "TRUNCATE wwf.species;"

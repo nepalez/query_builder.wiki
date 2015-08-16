@@ -3,7 +3,7 @@ Builds a ["DROP TABLE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.drop_table(:species)
+statement = QueryBuilder::CQL.drop_table(:species)
 
 statement.to_s
 # => "DROP TABLE species;"
@@ -18,7 +18,7 @@ The statement supports modifiers:
 ### #if_exists
 
 ```ruby
-statement = CQLBuilder.drop_table(:species).if_exists
+statement = QueryBuilder::CQL.drop_table(:species).if_exists
 
 statement.to_s
 # => "DROP TABLE IF EXISTS species;"
@@ -27,7 +27,7 @@ statement.to_s
 ### #use
 
 ```ruby
-statement = CQLBuilder.drop_table(:species).use(:wwf)
+statement = QueryBuilder::CQL.drop_table(:species).use(:wwf)
 
 statement.to_s
 # => "DROP TABLE wwf.species;"

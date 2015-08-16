@@ -3,7 +3,7 @@ Builds a ["CREATE TABLE" CQL3 statement](https://cassandra.apache.org/doc/cql3/C
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.create_table(:species)
+statement = QueryBuilder::CQL.create_table(:species)
 
 statement.to_s
 # => "CREATE TABLE species ();"
@@ -25,7 +25,7 @@ The modifiers can be applied many times at any order.
 ### #if_not_exists
 
 ```ruby
-statement = CQLBuilder.create_table(:species).if_not_exists
+statement = QueryBuilder::CQL.create_table(:species).if_not_exists
 
 statement.to_s
 # => "CREATE TABLE IF NOT EXISTS species ();"
@@ -34,7 +34,7 @@ statement.to_s
 ### #use
 
 ```ruby
-statement = CQLBuilder.create_table(:species).use(:wwf)
+statement = QueryBuilder::CQL.create_table(:species).use(:wwf)
 
 statement.to_s
 # => "CREATE TABLE wwf.species ();"
@@ -43,7 +43,7 @@ statement.to_s
 ### #column
 
 ```ruby
-statement = CQLBuilder.create_table(:species)
+statement = QueryBuilder::CQL.create_table(:species)
   .column(:name, cql_frozen[:text])
   .column(:number, :int)
   .column(:version, :int, static: true)
@@ -57,7 +57,7 @@ Use operators:
 * `cql_map[:type, :type]`, `cql_set[:type]`, and `cql_list[:type]` for CQL collection types.
 
 ```ruby
-statement = CQLBuilder.create_table(:species)
+statement = QueryBuilder::CQL.create_table(:species)
   .column(:families, cql_set[:text])
 
 statement.to_s
@@ -67,7 +67,7 @@ statement.to_s
 ### #primary_key
 
 ```ruby
-statement = CQLBuilder.create_table(:species)
+statement = QueryBuilder::CQL.create_table(:species)
   .column(:name, :text)
   .column(:family, :text)
   .column(:count, :int)
@@ -80,7 +80,7 @@ statement.to_s
 Use the `cql_composed[*columns]` to create composed partition key (notice square brackets):
 
 ```ruby
-statement = CQLBuilder.create_table(:species)
+statement = QueryBuilder::CQL.create_table(:species)
   .primary_key(cql_composed[:name, :family], :place)
 
 statement.to_s
@@ -90,7 +90,7 @@ statement.to_s
 ### #with
 
 ```ruby
-statement = CQLBuilder.create_table(:species)
+statement = QueryBuilder::CQL.create_table(:species)
   .with(read_repair_chance: 1.0)
   .with(compaction: { class: :SizeTieredCompactionStrategy, min_threshold: 6 })
 
@@ -101,7 +101,7 @@ statement.to_s
 ### #clustering_order
 
 ```ruby
-statement = CQLBuilder.create_table(:species).clustering_order(:name)
+statement = QueryBuilder::CQL.create_table(:species).clustering_order(:name)
 
 statement.to_s
 # => "CREATE TABLE species () WITH CLUSTERING ORDER BY (name ASC);"
@@ -110,7 +110,7 @@ statement.to_s
 Use the second argument `:desc` to make the order descending:
 
 ```ruby
-statement = CQLBuilder.create_table(:species).clustering_order(:name, :desc)
+statement = QueryBuilder::CQL.create_table(:species).clustering_order(:name, :desc)
 
 statement.to_s
 # => "CREATE TABLE species () WITH CLUSTERING ORDER BY (name DESC);"
@@ -119,7 +119,7 @@ statement.to_s
 ### #compact_storage
 
 ```ruby
-statement = CQLBuilder.create_table(:species).compact_storage
+statement = QueryBuilder::CQL.create_table(:species).compact_storage
 
 statement.to_s
 # => "CREATE TABLE species () WITH COMPACT STORAGE;"

@@ -3,7 +3,7 @@ Builds a ["DROP TRIGGER" CQL3 statement](https://cassandra.apache.org/doc/cql3/C
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.drop_trigger(:updateSpecies)
+statement = QueryBuilder::CQL.drop_trigger(:updateSpecies)
 
 statement.to_s
 # => "DROP TRIGGER updateSpecies;"
@@ -18,7 +18,7 @@ The statement supports modifiers:
 ### #if_exists
 
 ```ruby
-statement = CQLBuilder.drop_trigger(:updateSpecies).if_exists
+statement = QueryBuilder::CQL.drop_trigger(:updateSpecies).if_exists
 
 statement.to_s
 # => "DROP TRIGGER IF EXISTS updateSpecies;"
@@ -27,7 +27,7 @@ statement.to_s
 ### #on
 
 ```ruby
-statement = CQLBuilder.drop_trigger(:updateSpecies).on(:species)
+statement = QueryBuilder::CQL.drop_trigger(:updateSpecies).on(:species)
 
 statement.to_s
 # => "DROP TRIGGER updateSpecies ON species;"

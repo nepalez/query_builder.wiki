@@ -3,7 +3,7 @@ Builds the ["DELETE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.h
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.delete_from(:species)
+statement = QueryBuilder::CQL.delete_from(:species)
 
 statement.to_s
 # => "DELETE FROM species;"
@@ -24,7 +24,7 @@ The modifiers can be applied many times at any order.
 ### #use
 
 ```ruby
-statement = CQLBuilder.delete_from(:species).use(:wwf)
+statement = QueryBuilder::CQL.delete_from(:species).use(:wwf)
 
 statement.to_s
 # => "DELETE FROM wtf.species;"
@@ -33,7 +33,7 @@ statement.to_s
 ### #using
 
 ```ruby
-statement = CQLBuilder.delete_from(:species)
+statement = QueryBuilder::CQL.delete_from(:species)
   .using(ttl: 300, timestamp: 100009323)
 
 statement.to_s
@@ -43,7 +43,7 @@ statement.to_s
 ### #values (value)
 
 ```ruby
-statement = CQLBuilder.delete_from(:species)
+statement = QueryBuilder::CQL.delete_from(:species)
   .values(:name, :number)
   .value(cql_element[:places, 1])
 
@@ -56,7 +56,7 @@ Use operator `cql_element` to refer element of the CQL collection (notice square
 ### #where
 
 ```ruby
-statement = CQLBuilder.delete_from(:species)
+statement = QueryBuilder::CQL.delete_from(:species)
   .where(name: "Qiwi", state: cql_in("extinct", :not_found))
   .where(number: lt(1))
 
@@ -69,7 +69,7 @@ Use operators `cql_in`, `cql_lt`, `cql_gt`, `cql_lte`, `cql_gte` in the clause (
 Use operator `cql_element` like in `values` modifier.
 
 ```ruby
-statement = CQLBuilder.delete_from(:species).when(cql_element[:names, 1] => "Qiwi")
+statement = QueryBuilder::CQL.delete_from(:species).when(cql_element[:names, 1] => "Qiwi")
 
 statement.to_s
 # => "DELETE FROM species WHERE names[1] = 'Qiwi';"
@@ -78,7 +78,7 @@ statement.to_s
 ### #if
 
 ```ruby
-statement = CQLBuilder.delete_from(:species)
+statement = QueryBuilder::CQL.delete_from(:species)
   .if(name: "Qiwi", state: ["extinct", :not_found])
   .if(number: lt(1))
 
@@ -91,7 +91,7 @@ Use operators like in `where` modifier.
 ### #if_exists
 
 ```ruby
-statement = CQLBuilder.delete_from(:species).if_exists
+statement = QueryBuilder::CQL.delete_from(:species).if_exists
 
 statement.to_s
 # => "DELETE FROM species IF EXISTS;"

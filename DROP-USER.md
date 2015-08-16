@@ -3,7 +3,7 @@ Builds a ["DROP USER" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.drop_user(:andrew)
+statement = QueryBuilder::CQL.drop_user(:andrew)
 
 statement.to_s
 # => "DROP USER andrew;"
@@ -17,7 +17,7 @@ The statement supports modifiers:
 ### #if_exists
 
 ```ruby
-statement = CQLBuilder.drop_user(:andrew).if_exists
+statement = QueryBuilder::CQL.drop_user(:andrew).if_exists
 
 statement.to_s
 # => "DROP USER IF EXISTS andrew;"

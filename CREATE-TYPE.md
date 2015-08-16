@@ -3,7 +3,7 @@ Builds a ["CREATE TYPE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQ
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.create_type(:species)
+statement = QueryBuilder::CQL.create_type(:species)
 
 statement.to_s
 # => "CREATE TYPE species ();"
@@ -21,7 +21,7 @@ The modifiers can be applied many times at any order.
 ### #if_not_exists
 
 ```ruby
-statement = CQLBuilder.create_type(:species).if_not_exists
+statement = QueryBuilder::CQL.create_type(:species).if_not_exists
 
 statement.to_s
 # => "CREATE TYPE IF NOT EXISTS species ();"
@@ -30,7 +30,7 @@ statement.to_s
 ### #use
 
 ```ruby
-statement = CQLBuilder.create_type(:species).use(:wwf)
+statement = QueryBuilder::CQL.create_type(:species).use(:wwf)
 
 statement.to_s
 # => "CREATE TYPE wwf.species ();"
@@ -39,7 +39,7 @@ statement.to_s
 ### #field
 
 ```ruby
-statement = CQLBuilder.create_type(:species)
+statement = QueryBuilder::CQL.create_type(:species)
   .field(:name, cql_frozen[:text])
   .field(:number, :int)
 
@@ -52,7 +52,7 @@ Use operators:
 * `cql_map[:type, :type]`, `cql_set[:type]`, and `cql_list[:type]` for CQL collection types.
 
 ```ruby
-statement = CQLBuilder.create_type(:species)
+statement = QueryBuilder::CQL.create_type(:species)
   .field(:name, :text)
   .field(:families, cql_set[:text])
 

@@ -3,7 +3,7 @@ Builds an ["ALTER KEYSPACE" CQL3 statement](https://cassandra.apache.org/doc/cql
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.alter_keyspace(:wwf)
+statement = QueryBuilder::CQL.alter_keyspace(:wwf)
 
 statement.to_s
 # => "ALTER KEYSPACE wwf;"
@@ -19,7 +19,7 @@ The modifiers can be applied many times at any order.
 ### with
 
 ```ruby
-statement = CQLBuilder
+statement = QueryBuilder::CQL
   .alter_keyspace(:wwf)
   .with(replication: { class: :NetworkTopologyStrategy, DC1: 1, DC2: 3 })
   .with(durable_writes: false)

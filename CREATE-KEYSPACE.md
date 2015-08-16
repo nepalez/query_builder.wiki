@@ -3,7 +3,7 @@ Builds a ["CREATE KEYSPACE" CQL3 statement](https://cassandra.apache.org/doc/cql
 ## Basic Usage
 
 ```ruby
-statement = CQLBuilder.create_keyspace(:wwf)
+statement = QueryBuilder::CQL.create_keyspace(:wwf)
 
 statement.to_s
 # => "CREATE KEYSPACE wwf;"
@@ -20,7 +20,7 @@ The modifiers can be applied many times at any order.
 ### #if_not_exists
 
 ```ruby
-statement = CQLBuilder.create_keyspace(:wwf).if_not_exists
+statement = QueryBuilder::CQL.create_keyspace(:wwf).if_not_exists
 
 statement.to_s
 # => "CREATE KEYSPACE IF NOT EXISTS wwf;"
@@ -29,7 +29,7 @@ statement.to_s
 ### #with
 
 ```ruby
-statement = CQLBuilder
+statement = QueryBuilder::CQL
   .create_keyspace(:wwf)
   .with(replication: { class: :NetworkTopologyStrategy, DC1: 1, DC2: 3 })
   .with(durable_writes: false)
