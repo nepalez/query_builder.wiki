@@ -15,7 +15,7 @@
 * CREATE TRIGGER
 * [CREATE TYPE](https://github.com/nepalez/cql_builder/wiki/CREATE-TYPE)
 * [CREATE USER](https://github.com/nepalez/cql_builder/wiki/CREATE-USER)
-* DELETE
+* [DELETE](https://github.com/nepalez/cql_builder/wiki/DELETE)
 * DROP AGGREGATE
 * DROP FUNCTION
 * [DROP INDEX](https://github.com/nepalez/cql_builder/wiki/DROP-INDEX)
