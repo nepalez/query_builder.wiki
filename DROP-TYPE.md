@@ -1,4 +1,4 @@
-Creates the AST for the ["DROP TYPE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#dropTypeStmt).
+Builds a ["DROP TYPE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#dropTypeStmt).
 
 ## Basic Usage
 
