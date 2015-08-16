@@ -1,4 +1,4 @@
-Creates the AST for the ["LIST USERS" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#listUsersStmt).
+Builds a ["LIST USERS" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#listUsersStmt).
 
 ## Basic Usage
 
