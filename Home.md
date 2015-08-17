@@ -12,7 +12,7 @@
 * [CREATE KEYSPACE](https://github.com/nepalez/query_builder/wiki/CREATE-KEYSPACE)
 * CREATE ROLE
 * [CREATE TABLE](https://github.com/nepalez/query_builder/wiki/CREATE-TABLE)
-* CREATE TRIGGER
+* [CREATE TRIGGER](https://github.com/nepalez/query_builder/wiki/CREATE-TRIGGER)
 * [CREATE TYPE](https://github.com/nepalez/query_builder/wiki/CREATE-TYPE)
 * [CREATE USER](https://github.com/nepalez/query_builder/wiki/CREATE-USER)
 * [DELETE](https://github.com/nepalez/query_builder/wiki/DELETE)
