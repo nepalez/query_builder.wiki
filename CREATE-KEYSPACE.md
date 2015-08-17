@@ -1,12 +1,20 @@
 Builds a ["CREATE KEYSPACE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#createKeyspaceStmt).
 
+## Context
+
+The statement can be built in the context of some **keyspace**.
+
+```ruby
+keyspace = QueryBuilder::CQL.keyspace(:wildlife)
+```
+
 ## Basic Usage
 
 ```ruby
-statement = QueryBuilder::CQL.create_keyspace(:wwf)
+statement = keyspace.create
 
 statement.to_s
-# => "CREATE KEYSPACE wwf;"
+# => "CREATE KEYSPACE wildlife;"
 ```
 
 ## Modifiers (Clauses)
@@ -20,22 +28,22 @@ The modifiers can be applied many times at any order.
 ### #if_not_exists
 
 ```ruby
-statement = QueryBuilder::CQL.create_keyspace(:wwf).if_not_exists
+statement = keyspace.create
+  .if_not_exists
 
 statement.to_s
-# => "CREATE KEYSPACE IF NOT EXISTS wwf;"
+# => "CREATE KEYSPACE IF NOT EXISTS wildlife;"
 ```
 
 ### #with
 
 ```ruby
-statement = QueryBuilder::CQL
-  .create_keyspace(:wwf)
+statement = keyspace.create
   .with(replication: { class: :NetworkTopologyStrategy, DC1: 1, DC2: 3 })
   .with(durable_writes: false)
 
 statement.to_s
-# => "CREATE KEYSPACE wwf WITH replication: {'class': 'NetworkTopologyStrategy', 'DC1': 1, 'DC2': 3} AND durable_writes: false;"
+# => "CREATE KEYSPACE wildlife WITH replication: {'class': 'NetworkTopologyStrategy', 'DC1': 1, 'DC2': 3} AND durable_writes: false;"
 ```
 
 ## Operators

@@ -1,9 +1,17 @@
 Builds a ["DROP ROLE" CQL3 statement](http://docs.datastax.com/en/cql/3.3/cql/cql_reference/drop_role.html).
 
+## Context
+
+The statement can be built in a context of some **role**:
+
+```ruby
+role = QueryBuilder::CQL.role(:moderator)
+```
+
 ## Basic Usage
 
 ```ruby
-statement = QueryBuilder::CQL.drop_role(:moderator)
+statement = role.drop
 
 statement.to_s
 # => "DROP ROLE moderator;"
@@ -17,7 +25,7 @@ The statement supports modifiers:
 ### #if_exists
 
 ```ruby
-statement = QueryBuilder::CQL.drop_role(:moderator).if_exists
+statement = role.drop.if_exists
 
 statement.to_s
 # => "DROP ROLE IF EXISTS moderator;"

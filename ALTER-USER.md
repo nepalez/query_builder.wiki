@@ -1,9 +1,17 @@
 Builds an ["ALTER USER" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#alterUserStmt).
 
+## Context
+
+The statement can be built in a context of some **user**:
+
+```ruby
+user = QueryBuilder::CQL.user(:andrew)
+```
+
 ## Basic Usage
 
 ```ruby
-statement = QueryBuilder::CQL.alter_user(:andrew, :foobar)
+statement = user.alter(:foobar)
 
 statement.to_s
 # => "ALTER USER andrew WITH PASSWORD 'foobar';"
@@ -19,7 +27,7 @@ The modifiers can be applied many times at any order.
 ### #superuser
 
 ```ruby
-statement = QueryBuilder::CQL.alter_user(:andrew, :foobar)
+statement = user.alter(:foobar)
   .superuser
 
 statement.to_s
@@ -27,7 +35,7 @@ statement.to_s
 ```
 
 ```ruby
-statement = QueryBuilder::CQL.alter_user(:andrew, :foobar)
+statement = user.alter(:foobar)
   .superuser(false)
 
 statement.to_s

@@ -17,10 +17,10 @@ The statement supports modifiers:
 ### #use
 
 ```ruby
-statement = QueryBuilder::CQL.truncate(:species).use(:wwf)
+statement = QueryBuilder::CQL.truncate(:species).use(:wildlife)
 
 statement.to_s
-# => "TRUNCATE wwf.species;"
+# => "TRUNCATE wildlife.species;"
 ```
 
 ## Operators

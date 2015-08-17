@@ -1,36 +1,34 @@
 Builds a ["DROP FUNCTION" CQL3 statement](http://docs.datastax.com/en/cql/3.3/cql/cql_reference/drop_function.html).
 
+## Context
+
+The statement can be built in the context of some **function**.
+
+```ruby
+function = QueryBuilder::CQL.keyspace(:wildlife).function(:count_species)
+```
+
 ## Basic Usage
 
 ```ruby
-statement = QueryBuilder::CQL.drop_function(:count_species)
+statement = function.drop
 
 statement.to_s
-# => "DROP FUNCTION count_species;"
+# => "DROP FUNCTION wildlife.count_species;"
 ```
 
 ## Modifiers (Clauses)
 
 The statement supports modifiers:
-* `use(keyspace)`
 * `if_exists`
 
 ### #if_exists
 
 ```ruby
-statement = QueryBuilder::CQL.drop_function(:count_species).if_exists
+statement = function.drop.if_exists
 
 statement.to_s
-# => "DROP FUNCTION IF EXISTS count_species;"
-```
-
-### #use
-
-```ruby
-statement = QueryBuilder::CQL.drop_function(:count_species).use(:wwf)
-
-statement.to_s
-# => "DROP FUNCTION wwf.count_species;"
+# => "DROP FUNCTION IF EXISTS wildlife.count_species;"
 ```
 
 ## Operators

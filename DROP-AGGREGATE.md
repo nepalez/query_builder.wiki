@@ -1,36 +1,34 @@
 Builds a ["DROP AGGREGATE" CQL3 statement](http://docs.datastax.com/en/cql/3.3/cql/cql_reference/drop_UDA.html).
 
+## Context
+
+The statement can be built in the context of some **aggregate**.
+
+```ruby
+aggregate = QueryBuilder::CQL.keyspace(:wildlife).aggregate(:numAverage)
+```
+
 ## Basic Usage
 
 ```ruby
-statement = QueryBuilder::CQL.drop_aggregate("numAverage")
+statement = aggregate.drop
 
 statement.to_s
-# => "DROP AGGREGATE numAverage;"
+# => "DROP AGGREGATE wildlife.numAverage;"
 ```
 
 ## Modifiers (Clauses)
 
 The statement supports modifiers:
-* `use(keyspace)`
 * `if_exists`
 
 ### #if_exists
 
 ```ruby
-statement = QueryBuilder::CQL.drop_aggregate("numAverage").if_exists
+statement = aggregate.drop.if_exists
 
 statement.to_s
-# => "DROP AGGREGATE IF EXISTS numAverage;"
-```
-
-### #use
-
-```ruby
-statement = QueryBuilder::CQL.drop_aggregate("numAverage").use(:wwf)
-
-statement.to_s
-# => "DROP AGGREGATE wwf.numAverage;"
+# => "DROP AGGREGATE IF EXISTS wildlife.numAverage;"
 ```
 
 ## Operators

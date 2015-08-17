@@ -1,18 +1,25 @@
 Builds the ["UPDATE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#deleteStmt).
 
+## Context
+
+The statement can be built in a context of some **table**:
+
+```ruby
+table = QueryBuilder::CQL.keyspace(:wildlife).table(:species)
+```
+
 ## Basic Usage
 
 ```ruby
-statement = QueryBuilder::CQL.update(:species)
+statement = table.update
 
 statement.to_s
-# => "UPDATE species;"
+# => "UPDATE wildlife.species;"
 ```
 
 ## Modifiers (Clauses)
 
 The statement supports modifiers:
-* `use(keyspace)`
 * `using(options)`
 * `set(options)`
 * `where(options)`
@@ -21,64 +28,55 @@ The statement supports modifiers:
 
 The modifiers can be applied many times at any order.
 
-### #use
-
-```ruby
-statement = QueryBuilder::CQL.update(:species).use(:wwf)
-
-statement.to_s
-# => "UPDATE wtf.species;"
-```
-
 ### #using
 
 ```ruby
-statement = QueryBuilder::CQL.update(:species)
+statement = table.update
   .using(ttl: 300, timestamp: 100009323)
 
 statement.to_s
-# => "UPDATE species USING TTL 300 AND TIMESTAMP 100009323;"
+# => "UPDATE wildlife.species USING TTL 300 AND TIMESTAMP 100009323;"
 ```
 
 ### #set
 
 ```ruby
-statement = QueryBuilder::CQL.update(:species)
+statement = table.update
   .set(name: "tiger", weight: 300)
 
 statement.to_s
-# => "UPDATE species SET name = 'tiger', weight = 300;"
+# => "UPDATE wildlife.species SET name = 'tiger', weight = 300;"
 ```
 
 Use operator `cql_element[column, key]` to refer element of CLQ collection (notice square brackets):
 
 ```ruby
-statement = QueryBuilder::CQL.update(:species)
+statement = table.update
   .set(cql_element(:names, 1) => :cat)
 
 statement.to_s
-# => "UPDATE species SET names[1] = 'cat';"
+# => "UPDATE wildlife.species SET names[1] = 'cat';"
 ```
 
 Use operators `cql_inc` and `cql_dec` for incrementing/decrementing a counter (notice round brackets):
 
 ```ruby
-statement = QueryBuilder::CQL.update(:species)
+statement = table.update
   .set(number: cql_inc(15))
 
 statement.to_s
-# => "UPDATE species SET number = number + 15;"
+# => "UPDATE wildlife.species SET number = number + 15;"
 ```
 
 ### #where
 
 ```ruby
-statement = QueryBuilder::CQL.update(:species)
+statement = table.update
   .where(name: "cat", area: [:city, :suburbs])
   .where(number: gte(100))
 
 statement.to_s
-# => "UPDATE species WHERE name = 'cat' AND area IN ('city', 'suburbs') AND number >= 100;"
+# => "UPDATE wildlife.species WHERE name = 'cat' AND area IN ('city', 'suburbs') AND number >= 100;"
 ```
 
 Use operators `cql_in`, `cql_lt`, `cql_gt`, `cql_lte`, `cql_gte` in the clause (notice round brackets).
@@ -88,12 +86,12 @@ Use operator `cql_element` just like in `set` modifier.
 ### #if
 
 ```ruby
-statement = QueryBuilder::CQL.update(:species)
+statement = table.update
   .if(name: "Qiwi", state: ["extinct", :not_found])
   .if(number: lt(1))
 
 statement.to_s
-# => "UPDATE species IF name = 'Qiwi' AND state IN ('extinct', 'not_found') AND number < 1;"
+# => "UPDATE wildlife.species IF name = 'Qiwi' AND state IN ('extinct', 'not_found') AND number < 1;"
 ```
 
 Use operators just like in `where` modifier.
@@ -101,10 +99,10 @@ Use operators just like in `where` modifier.
 ### #if_exists
 
 ```ruby
-statement = QueryBuilder::CQL.update(:species).if_exists
+statement = table.update.if_exists
 
 statement.to_s
-# => "UPDATE species IF EXISTS;"
+# => "UPDATE wildlife.species IF EXISTS;"
 ```
 
 ## Operators

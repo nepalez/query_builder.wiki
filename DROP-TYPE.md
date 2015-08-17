@@ -1,12 +1,20 @@
 Builds a ["DROP TYPE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#dropTypeStmt).
 
+## Context
+
+The statement can be built in the context of some **type**.
+
+```ruby
+type = QueryBuilder::CQL.keyspace(:wildlife).type(:species)
+```
+
 ## Basic Usage
 
 ```ruby
-statement = QueryBuilder::CQL.drop_type(:species)
+statement = type.drop
 
 statement.to_s
-# => "DROP TYPE species;"
+# => "DROP TYPE wildlife.species;"
 ```
 
 ## Modifiers (Clauses)
@@ -17,10 +25,10 @@ The statement supports modifiers:
 ### #if_exists
 
 ```ruby
-statement = QueryBuilder::CQL.drop_type(:species).if_exists
+statement = type.drop.if_exists
 
 statement.to_s
-# => "DROP TYPE IF EXISTS species;"
+# => "DROP TYPE IF EXISTS wildlife.species;"
 ```
 
 ## Operators

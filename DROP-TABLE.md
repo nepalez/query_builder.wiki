@@ -1,36 +1,34 @@
 Builds a ["DROP TABLE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#dropTableStmt).
 
+## Context
+
+The statement can be built in a context of some **table**:
+
+```ruby
+table = QueryBuilder::CQL.keyspace(:wildlife).table(:species)
+```
+
 ## Basic Usage
 
 ```ruby
-statement = QueryBuilder::CQL.drop_table(:species)
+statement = table.drop
 
 statement.to_s
-# => "DROP TABLE species;"
+# => "DROP TABLE wildlife.species;"
 ```
 
 ## Modifiers (Clauses)
 
 The statement supports modifiers:
-* `use(keyspace)`
 * `if_exists`
 
 ### #if_exists
 
 ```ruby
-statement = QueryBuilder::CQL.drop_table(:species).if_exists
+statement = table.drop.if_exists
 
 statement.to_s
-# => "DROP TABLE IF EXISTS species;"
-```
-
-### #use
-
-```ruby
-statement = QueryBuilder::CQL.drop_table(:species).use(:wwf)
-
-statement.to_s
-# => "DROP TABLE wwf.species;"
+# => "DROP TABLE IF EXISTS wildlife.species;"
 ```
 
 ## Operators

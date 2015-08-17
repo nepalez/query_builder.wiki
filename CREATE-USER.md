@@ -1,9 +1,17 @@
 Builds a ["CREATE USER" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#createUserStmt).
 
+## Context
+
+The statement can be built in the context of some **user**.
+
+```ruby
+user = QueryBuilder::CQL.user(:andrew)
+```
+
 ## Basic Usage
 
 ```ruby
-statement = QueryBuilder::CQL.create_user(:andrew, :foobar)
+statement = user.create(:foobar)
 
 statement.to_s
 # => "CREATE USER andrew WITH PASSWORD 'foobar';"
@@ -20,7 +28,7 @@ The modifiers can be applied many times at any order.
 ### #if_not_exists
 
 ```ruby
-statement = QueryBuilder::CQL.create_user(:andrew, :foobar)
+statement = user.create(:foobar)
   .if_not_exists
 
 statement.to_s
@@ -30,7 +38,7 @@ statement.to_s
 ### #superuser
 
 ```ruby
-statement = QueryBuilder::CQL.create_user(:andrew, :foobar)
+statement = user.create(:foobar)
   .superuser
 
 statement.to_s
@@ -38,7 +46,7 @@ statement.to_s
 ```
 
 ```ruby
-statement = QueryBuilder::CQL.create_user(:andrew, :foobar)
+statement = user.create(:foobar)
   .superuser(false)
 
 statement.to_s
