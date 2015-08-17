@@ -8,7 +8,7 @@
 * BATCH
 * CREATE AGGREGATE
 * CREATE FUNCTION
-* CREATE INDEX
+* [CREATE INDEX](https://github.com/nepalez/query_builder/wiki/CREATE-INDEX)
 * [CREATE KEYSPACE](https://github.com/nepalez/query_builder/wiki/CREATE-KEYSPACE)
 * CREATE ROLE
 * [CREATE TABLE](https://github.com/nepalez/query_builder/wiki/CREATE-TABLE)
