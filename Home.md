@@ -28,7 +28,7 @@
 * GRANT PERMISSION
 * [INSERT](https://github.com/nepalez/query_builder/wiki/INSERT)
 * LIST PERMISSIONS
-* LIST ROLES
+* [LIST ROLES](https://github.com/nepalez/query_builder/wiki/LIST-ROLES)
 * [LIST USERS](https://github.com/nepalez/query_builder/wiki/LIST-USERS)
 * REVOKE PERMISSION
 * SELECT
