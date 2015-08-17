@@ -20,7 +20,7 @@
 * DROP FUNCTION
 * [DROP INDEX](https://github.com/nepalez/query_builder/wiki/DROP-INDEX)
 * [DROP KEYSPACE](https://github.com/nepalez/query_builder/wiki/DROP-KEYSPACE)
-* DROP ROLE
+* [DROP ROLE](https://github.com/nepalez/query_builder/wiki/DROP-ROLE)
 * [DROP TABLE](https://github.com/nepalez/query_builder/wiki/DROP-TABLE)
 * [DROP TYPE](https://github.com/nepalez/query_builder/wiki/DROP-TYPE)
 * [DROP TRIGGER](https://github.com/nepalez/query_builder/wiki/DROP-TRIGGER)
@@ -28,6 +28,7 @@
 * GRANT PERMISSION
 * [INSERT](https://github.com/nepalez/query_builder/wiki/INSERT)
 * LIST PERMISSIONS
+* LIST ROLES
 * [LIST USERS](https://github.com/nepalez/query_builder/wiki/LIST-USERS)
 * REVOKE PERMISSION
 * SELECT
