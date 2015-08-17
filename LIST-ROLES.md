@@ -3,7 +3,7 @@ Builds a ["LIST ROLES" CQL3 statement](http://docs.datastax.com/en/cql/3.3/cql/c
 ## Basic Usage
 
 ```ruby
-statement = QueryBuilder::CQL.list_roles
+statement = QueryBuilder::CQL.roles
 
 statement.to_s
 # => "LIST ROLES;"
