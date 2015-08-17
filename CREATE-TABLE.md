@@ -13,10 +13,10 @@ statement.to_s
 
 The statement supports modifiers:
 * `if_not_exists`
-* `use(:keyspace_name)`
+* `use(keyspace)`
 * `column(name, type, static: false)`
 * `primary_key(*columns)`
-* `with(hash)`
+* `with(options)`
 * `clustering_order(column_name, order = :asc)`
 * `compact_storage`
 

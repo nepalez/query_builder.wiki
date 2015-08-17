@@ -12,7 +12,7 @@ statement.to_s
 ## Modifiers (Clauses)
 
 The statement supports modifiers:
-* `use(:keyspace_name)`
+* `use(keyspace)`
 * `if_exists`
 
 ### #if_exists

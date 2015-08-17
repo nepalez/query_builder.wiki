@@ -26,7 +26,7 @@
 * [DROP TRIGGER](https://github.com/nepalez/query_builder/wiki/DROP-TRIGGER)
 * [DROP USER](https://github.com/nepalez/query_builder/wiki/DROP-USER)
 * GRANT PERMISSION
-* INSERT
+* [INSERT](https://github.com/nepalez/query_builder/wiki/INSERT)
 * LIST PERMISSIONS
 * [LIST USERS](https://github.com/nepalez/query_builder/wiki/LIST-USERS)
 * REVOKE PERMISSION
@@ -36,3 +36,18 @@
 * [UPDATE](https://github.com/nepalez/query_builder/wiki/UPDATE)
 
 ## Supported Operators
+
+* cql_composite
+* cql_dec
+* cql_element
+* cql_frozen
+* cql_qt
+* cql_gte
+* cql_in
+* cql_inc
+* cql_list
+* cql_lt
+* cql_lte
+* cql_map
+* cql_set
+* cql_tuple

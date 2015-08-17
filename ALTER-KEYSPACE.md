@@ -12,7 +12,7 @@ statement.to_s
 ## Modifiers (Clauses)
 
 The statement supports modifiers:
-* `with(hash)`
+* `with(options)`
 
 The modifiers can be applied many times at any order.
 

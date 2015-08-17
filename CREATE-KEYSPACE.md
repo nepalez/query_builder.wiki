@@ -13,7 +13,7 @@ statement.to_s
 
 The statement supports modifiers:
 * `if_not_exists`
-* `with(hash)`
+* `with(options)`
 
 The modifiers can be applied many times at any order.
 

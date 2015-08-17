@@ -44,7 +44,7 @@ statement.to_s
 
 ```ruby
 statement = QueryBuilder::CQL.update(:species)
-  .set(:name, "tiger", weight: 300)
+  .set(name: "tiger", weight: 300)
 
 statement.to_s
 # => "UPDATE species SET name = 'tiger', weight = 300;"
