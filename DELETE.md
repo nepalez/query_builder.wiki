@@ -20,13 +20,28 @@ statement.to_s
 ## Modifiers (Clauses)
 
 The statement supports modifiers:
+* `delete(*columns)`
 * `using(options)`
-* `values(*columns)` or `value(column)`
 * `where(options)`
 * `if(options)`
 * `if_exists`
 
 The modifiers can be applied many times at any order.
+
+### #delete
+
+The command can be repeated to add columns to the statement:
+
+```ruby
+statement = table
+  .delete(:name, :number)
+  .delete(cql_element[:places, 1])
+
+statement.to_s
+# => "DELETE name, number, places[1] FROM wildlife.species;"
+```
+
+Use operator `cql_element` to refer element of the CQL collection (notice square brackets):
 
 ### #using
 
@@ -37,19 +52,6 @@ statement = table.delete
 statement.to_s
 # => "DELETE FROM wildlife.species USING TTL 300 AND TIMESTAMP 100009323;"
 ```
-
-### #values (value)
-
-```ruby
-statement = table.delete
-  .values(:name, :number)
-  .value(cql_element[:places, 1])
-
-statement.to_s
-# => "DELETE name, number, places[1] FROM wildlife.species;"
-```
-
-Use operator `cql_element` to refer element of the CQL collection (notice square brackets):
 
 ### #where
 
