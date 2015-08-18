@@ -1,4 +1,4 @@
-Builds a ["DROP TABLE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#dropTableStmt).
+Builds a ["DROP TABLE" CQL3 statement](http://docs.datastax.com/en/cql/3.3/cql/cql_reference/drop_table_r.html).
 
 ## Context
 

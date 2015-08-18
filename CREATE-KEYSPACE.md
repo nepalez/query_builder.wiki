@@ -1,4 +1,4 @@
-Builds a ["CREATE KEYSPACE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#createKeyspaceStmt).
+Builds a ["CREATE KEYSPACE" CQL3 statement](http://docs.datastax.com/en/cql/3.3/cql/cql_reference/create_keyspace_r.html).
 
 ## Context
 

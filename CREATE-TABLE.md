@@ -1,4 +1,4 @@
-Builds a ["CREATE TABLE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#createTableStmt).
+Builds a ["CREATE TABLE" CQL3 statement](http://docs.datastax.com/en/cql/3.3/cql/cql_reference/create_table_r.html).
 
 ## Context
 

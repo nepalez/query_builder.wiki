@@ -1,4 +1,4 @@
-Builds a ["DROP USER" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#dropUserStmt).
+Builds a ["DROP USER" CQL3 statement](http://docs.datastax.com/en/cql/3.3/cql/cql_reference/drop_user_r.html).
 
 ## Context
 

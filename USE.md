@@ -1,4 +1,4 @@
-Builds a ["USE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#useStmt).
+Builds a ["USE" CQL3 statement](http://docs.datastax.com/en/cql/3.3/cql/cql_reference/use_r.html).
 
 ## Context
 

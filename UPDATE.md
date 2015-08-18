@@ -1,4 +1,4 @@
-Builds the ["UPDATE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#deleteStmt).
+Builds the ["UPDATE" CQL3 statement](http://docs.datastax.com/en/cql/3.3/cql/cql_reference/update_r.html).
 
 ## Context
 

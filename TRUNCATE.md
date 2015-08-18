@@ -1,4 +1,4 @@
-Builds a ["TRUNCATE" CQL3 statement](https://cassandra.apache.org/doc/cql3/CQL.html#truncateStmt).
+Builds a ["TRUNCATE" CQL3 statement](http://docs.datastax.com/en/cql/3.3/cql/cql_reference/truncate_r.html).
 
 ## Basic Usage
 
