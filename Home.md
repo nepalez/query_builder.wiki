@@ -2,7 +2,11 @@
 
 * [ALTER KEYSPACE](https://github.com/nepalez/query_builder/wiki/ALTER-KEYSPACE)
 * [ALTER ROLE](https://github.com/nepalez/query_builder/wiki/ALTER-ROLE)
-* ALTER TABLE
+* [ALTER TABLE ... ADD](https://github.com/nepalez/query_builder/wiki/ALTER-TABLE-...-ADD)
+* [ALTER TABLE ... ALTER](https://github.com/nepalez/query_builder/wiki/ALTER-TABLE-...-ALTER)
+* [ALTER TABLE ... DROP](https://github.com/nepalez/query_builder/wiki/ALTER-TABLE-...-DROP)
+* [ALTER TABLE ... RENAME](https://github.com/nepalez/query_builder/wiki/ALTER-TABLE-...-RENAME)
+* [ALTER TABLE ... WITH](https://github.com/nepalez/query_builder/wiki/ALTER-TABLE-...-WITH)
 * ALTER TYPE
 * [ALTER USER](https://github.com/nepalez/query_builder/wiki/ALTER-USER)
 * BATCH
