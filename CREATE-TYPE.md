@@ -11,36 +11,28 @@ type = QueryBuilder::CQL.keyspace(:wildlife).type(:species)
 ## Basic Usage
 
 ```ruby
-statement = type.create
+statement = type.create(id: :int, name: :text)
 
 statement.to_s
-# => "CREATE TYPE wildlife.species ();"
+# => "CREATE TYPE wildlife.species (id int, type text);"
 ```
 
 ## Modifiers (Clauses)
 
 The statement supports modifiers:
+* `add(options)`
 * `if_not_exists`
-* `field(name, type)`
 
 The modifiers can be applied many times at any order.
 
-### #if_not_exists
+### #add
+
+Adds new fields to the type:
 
 ```ruby
-statement = type.create
-  .if_not_exists
-
-statement.to_s
-# => "CREATE TYPE IF NOT EXISTS wildlife.species ();"
-```
-
-### #field
-
-```ruby
-statement = type.create
-  .field(:name, cql_frozen[:text])
-  .field(:number, :int)
+statement = type
+  .create(name: cql_frozen[:text])
+  .add(number: :int)
 
 statement.to_s
 # => "CREATE TYPE wildlife.species (name FROZEN <text>, number int);"
@@ -51,17 +43,27 @@ Use operators:
 * `cql_map[:type, :type]`, `cql_set[:type]`, and `cql_list[:type]` for CQL collection types.
 
 ```ruby
-statement = type.create
-  .field(:name, :text)
-  .field(:families, cql_set[:text])
+statement = type
+  .create(name: :text)
+  .add(families: cql_set[:text])
 
 statement.to_s
 # => "CREATE TYPE wildlife.species (name text, families SET<text>);"
 ```
 
+### #if_not_exists
+
+```ruby
+statement = type.create(id: :int, type: :text)
+  .if_not_exists
+
+statement.to_s
+# => "CREATE TYPE IF NOT EXISTS wildlife.species (id int, type text);"
+```
+
 ## Operators
 
-The statement uses operators in the `field` type definition:
+The statement uses operators in the `add` type definition:
 * `cql_frozen`
 * `cql_list`
 * `cql_set`
