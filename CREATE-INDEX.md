@@ -14,58 +14,56 @@ index = QueryBuilder::CQL
 ## Basic Usage
 
 ```ruby
-statement = index.create
+statement = index.create(:id, :priority)
 
 statement.to_s
-# => "CREATE INDEX species_state ON wildlife.species ();"
+# => "CREATE INDEX species_state ON wildlife.species (id, priority);"
 ```
 
-A custom index is created when index has no name:
+A custom index is created when index has **no name**:
 
 ```ruby
-statement = QueryBuilder::CQL.keyspace(:wildlife).table(:species).index.create
+statement = QueryBuilder::CQL.keyspace(:wildlife).table(:species)
+  .index
+  .create(:id, :priority)
 
 statement.to_s
-# => "CREATE CUSTOM INDEX ON species ();"
+# => "CREATE CUSTOM INDEX ON species (id, priority);"
 ```
 
 ## Modifiers (Clauses)
 
 The statement supports modifiers:
-* [if_not_exists](#if_not_exists)
 * [columns](#columns)
+* [if_not_exists](#if_not_exists)
 * [using](#using)
 * [with](#with)
 
 The modifiers can be applied many times at any order.
 
-### if_not_exists
-
-```ruby
-statement = index.create
-  .if_not_exists
-
-statement.to_s
-# => "CREATE INDEX IF NOT EXISTS species_state ON wildlife.species ();"
-```
-
 ### columns
 
 ```ruby
-statement = index.create
-  .columns([:id, :priority], :state)
+statement = index.create(:id)
+  .columns(:priority, :state)
+
+statement.to_s
+# => "CREATE INDEX species_state ON wildlife.species (id, priority, state);"
+```
+
+Use an array for the composite partition key `(id, priority)`:
+
+```ruby
+statement = index.create([:id, :priority], :state)
 
 statement.to_s
 # => "CREATE INDEX species_state ON wildlife.species ((id, priority), state);"
 ```
 
-Notice the usage of the array for the composite partition key `(id, priority)`.
-
 Use `cql_keys` operator to provide index on map collection keys (notice square brackets):
 
 ```ruby
-statement = index.create
-  .columns(cql_keys[:state])
+statement = index.create(cql_keys[:state])
 
 statement.to_s
 # => "CREATE INDEX species_state ON wildlife.species (KEYS(state));"
@@ -74,8 +72,7 @@ statement.to_s
 Use `cql_entries` operator to provide index on map entries (notice square brackets):
 
 ```ruby
-statement = index.create
-  .columns(cql_entries[:state])
+statement = index.create(cql_entries[:state])
 
 statement.to_s
 # => "CREATE INDEX species_state ON wildlife.species (ENTRIES(state));"
@@ -84,31 +81,40 @@ statement.to_s
 Use `cql_full` operator to provide index on a full frozen collection (notice square brackets):
 
 ```ruby
-statement = index.create
-  .columns(cql_full[:state])
+statement = index.create(cql_full[:state])
 
 statement.to_s
 # => "CREATE INDEX species_state ON wildlife.species (FULL(state));"
 ```
 
+### if_not_exists
+
+```ruby
+statement = index.create(:id, :priority)
+  .if_not_exists
+
+statement.to_s
+# => "CREATE INDEX IF NOT EXISTS species_state ON wildlife.species (id, priority);"
+```
+
 ### using
 
 ```ruby
-statement = index.create
+statement = index.create(:id, :priority)
   .using("path.to.the.IndexClass")
 
 statement.to_s
-# => "CREATE INDEX species_state ON wildlife.species () USING 'path.to.the.IndexClass';"
+# => "CREATE INDEX species_state ON wildlife.species (id, priority) USING 'path.to.the.IndexClass';"
 ```
 
 ### with
 
 ```ruby
-statement = index.create
+statement = index.create(:id, :priority)
   .with(storage: "/mnt/ssd/indexes/")
 
 statement.to_s
-# => "CREATE INDEX species_state ON wildlife.species () WITH OPTIONS = {'storage': '/mnt/ssd/indexes/'};"
+# => "CREATE INDEX species_state ON wildlife.species (id, priority) WITH OPTIONS = {'storage': '/mnt/ssd/indexes/'};"
 ```
 
 ## Operators
