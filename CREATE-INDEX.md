@@ -34,18 +34,20 @@ statement.to_s
 ## Modifiers (Clauses)
 
 The statement supports modifiers:
-* [columns](#columns)
+* [add](#add)
 * [if_not_exists](#if_not_exists)
 * [using](#using)
 * [with](#with)
 
 The modifiers can be applied many times at any order.
 
-### columns
+### add
+
+Adds additional columns to the index
 
 ```ruby
 statement = index.create(:id)
-  .columns(:priority, :state)
+  .add(:priority, :state)
 
 statement.to_s
 # => "CREATE INDEX species_state ON wildlife.species (id, priority, state);"
@@ -119,7 +121,7 @@ statement.to_s
 
 ## Operators
 
-The statement uses operators to provide collection keys in `columns` statement:
+The statement uses operators to provide collection keys in `add` statement:
 * `cql_keys`
 * `cql_entries`
 * `cql_full`
