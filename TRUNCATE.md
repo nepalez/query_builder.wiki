@@ -14,7 +14,7 @@ statement.to_s
 The statement supports modifiers:
 * `use(:keyspace)`
 
-### #use
+### use
 
 ```ruby
 statement = QueryBuilder::CQL.truncate(:species).use(:wildlife)

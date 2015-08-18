@@ -25,7 +25,7 @@ The statement supports modifiers:
 
 The modifiers can be applied many times at any order.
 
-### #if_not_exists
+### if_not_exists
 
 ```ruby
 statement = user.create(:foobar)
@@ -35,7 +35,7 @@ statement.to_s
 # => "CREATE USER IF NOT EXISTS andrew WITH PASSWORD 'foobar';"
 ```
 
-### #superuser
+### superuser
 
 ```ruby
 statement = user.create(:foobar)

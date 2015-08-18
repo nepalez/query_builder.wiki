@@ -29,7 +29,7 @@ The statement supports modifiers:
 
 The modifiers can be applied many times at any order.
 
-### #if_not_exists
+### if_not_exists
 
 ```ruby
 statement = table.create
@@ -39,7 +39,7 @@ statement.to_s
 # => "CREATE TABLE IF NOT EXISTS wildlife.species ();"
 ```
 
-### #column
+### column
 
 ```ruby
 statement = table.create
@@ -63,7 +63,7 @@ statement.to_s
 # => "CREATE TABLE wildlife.species (families SET<text>);"
 ```
 
-### #primary_key
+### primary_key
 
 ```ruby
 statement = table.create
@@ -86,7 +86,7 @@ statement.to_s
 # => "CREATE TABLE wildlife.species (PRIMARY KEY ((name, family), place));"
 ```
 
-### #with
+### with
 
 ```ruby
 statement = table.create
@@ -97,7 +97,7 @@ statement.to_s
 # => "CREATE TABLE wildlife.species () WITH read_repair_change = 1.0 AND compaction = {'class': 'SizeTieredCompactionStrategy', 'min_threshold': 6};"
 ```
 
-### #clustering_order
+### clustering_order
 
 ```ruby
 statement = table.create
@@ -116,7 +116,7 @@ statement.to_s
 # => "CREATE TABLE wildlife.species () WITH CLUSTERING ORDER BY (name DESC);"
 ```
 
-### #compact_storage
+### compact_storage
 
 ```ruby
 statement = table.create

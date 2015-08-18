@@ -28,7 +28,7 @@ The statement supports modifiers:
 
 The modifiers can be applied many times at any order.
 
-### #if_not_exists
+### if_not_exists
 
 ```ruby
 statement = trigger.create
@@ -38,7 +38,7 @@ statement.to_s
 # => "CREATE TRIGGER IF NOT EXISTS javaTrigger ON wildlife.species;"
 ```
 
-### #using
+### using
 
 ```ruby
 statement = trigger.create

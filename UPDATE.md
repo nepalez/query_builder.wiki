@@ -28,7 +28,7 @@ The statement supports modifiers:
 
 The modifiers can be applied many times at any order.
 
-### #update
+### update
 
 The method call can be repeated to add new values to the statement:
 
@@ -59,7 +59,7 @@ statement.to_s
 # => "UPDATE wildlife.species SET number = number + 15;"
 ```
 
-### #using
+### using
 
 ```ruby
 statement = table.update(name: :tiger)
@@ -69,7 +69,7 @@ statement.to_s
 # => "UPDATE wildlife.species SET name = 'tiger' USING TTL 300 AND TIMESTAMP 100009323;"
 ```
 
-### #where
+### where
 
 ```ruby
 statement = table.update(name: :tiger)
@@ -84,7 +84,7 @@ Use operators `cql_in`, `cql_lt`, `cql_gt`, `cql_lte`, `cql_gte` in the clause (
 
 Use operator `cql_element` just like in `update` modifier.
 
-### #if
+### if
 
 ```ruby
 statement = table.update(name: "Qiwi (extinct)")
@@ -97,7 +97,7 @@ statement.to_s
 
 Use operators just like in `where` modifier.
 
-### #if_exists
+### if_exists
 
 ```ruby
 statement = table.update(name: :mammoth).if_exists

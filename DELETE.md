@@ -28,7 +28,7 @@ The statement supports modifiers:
 
 The modifiers can be applied many times at any order.
 
-### #delete
+### delete
 
 The command can be repeated to add columns to the statement:
 
@@ -43,7 +43,7 @@ statement.to_s
 
 Use operator `cql_element` to refer element of the CQL collection (notice square brackets):
 
-### #using
+### using
 
 ```ruby
 statement = table.delete
@@ -53,7 +53,7 @@ statement.to_s
 # => "DELETE FROM wildlife.species USING TTL 300 AND TIMESTAMP 100009323;"
 ```
 
-### #where
+### where
 
 ```ruby
 statement = table.delete
@@ -76,7 +76,7 @@ statement.to_s
 # => "DELETE FROM wildlife.species WHERE names[1] = 'Qiwi';"
 ```
 
-### #if
+### if
 
 ```ruby
 statement = table.delete
@@ -89,7 +89,7 @@ statement.to_s
 
 Use operators like in `where` modifier.
 
-### #if_exists
+### if_exists
 
 ```ruby
 statement = table.delete

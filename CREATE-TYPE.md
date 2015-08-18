@@ -25,7 +25,7 @@ The statement supports modifiers:
 
 The modifiers can be applied many times at any order.
 
-### #add
+### add
 
 Adds new fields to the type:
 
@@ -51,7 +51,7 @@ statement.to_s
 # => "CREATE TYPE wildlife.species (name text, families SET<text>);"
 ```
 
-### #if_not_exists
+### if_not_exists
 
 ```ruby
 statement = type.create(id: :int, type: :text)

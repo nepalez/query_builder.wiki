@@ -23,7 +23,7 @@ statement.to_s
 The statement supports modifiers:
 * `if_exists`
 
-### #if_exists
+### if_exists
 
 ```ruby
 statement = QueryBuilder::CQL.drop_index(:species).if_exists

@@ -24,7 +24,7 @@ The statement supports modifiers:
 
 The modifiers can be applied many times at any order.
 
-### #superuser
+### superuser
 
 ```ruby
 statement = user.alter(:foobar)

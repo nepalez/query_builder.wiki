@@ -22,7 +22,7 @@ statement.to_s
 The statement supports modifiers:
 * `if_exists`
 
-### #if_exists
+### if_exists
 
 ```ruby
 statement = user.drop.if_exists

@@ -26,7 +26,7 @@ The statement supports modifiers:
 
 The modifiers can be applied many times at any order.
 
-### #insert
+### insert
 
 The method can be repeated to add new values to the statement:
 
@@ -50,7 +50,7 @@ statement.to_s
 # => "INSERT INTO wildlife.species (names, description) VALUES (['tiger', 'pantera tigra'], {'weight': 300, 'size': 3});"
 ```
 
-### #using
+### using
 
 ```ruby
 statement = table.insert(name: :tiger)
@@ -60,7 +60,7 @@ statement.to_s
 # => "INSERT INTO wildlife.species (name) VALUES ('tiger') USING TTL 300 AND TIMESTAMP 100009323;"
 ```
 
-### #if_not_exists
+### if_not_exists
 
 ```ruby
 statement = table.insert(name: :tiger).if_not_exists

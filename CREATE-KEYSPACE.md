@@ -25,7 +25,7 @@ The statement supports modifiers:
 
 The modifiers can be applied many times at any order.
 
-### #if_not_exists
+### if_not_exists
 
 ```ruby
 statement = keyspace.create
@@ -35,7 +35,7 @@ statement.to_s
 # => "CREATE KEYSPACE IF NOT EXISTS wildlife;"
 ```
 
-### #with
+### with
 
 ```ruby
 statement = keyspace.create
