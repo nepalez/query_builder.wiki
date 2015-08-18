@@ -29,12 +29,12 @@
 * [DROP TRIGGER](https://github.com/nepalez/query_builder/wiki/DROP-TRIGGER)
 * [DROP TYPE](https://github.com/nepalez/query_builder/wiki/DROP-TYPE)
 * [DROP USER](https://github.com/nepalez/query_builder/wiki/DROP-USER)
-* GRANT PERMISSION
+* [GRANT](https://github.com/nepalez/query_builder/wiki/GRANT)
 * [INSERT](https://github.com/nepalez/query_builder/wiki/INSERT)
 * LIST PERMISSIONS
 * [LIST ROLES](https://github.com/nepalez/query_builder/wiki/LIST-ROLES)
 * [LIST USERS](https://github.com/nepalez/query_builder/wiki/LIST-USERS)
-* REVOKE PERMISSION
+* [REVOKE](https://github.com/nepalez/query_builder/wiki/REVOKE)
 * SELECT
 * [TRUNCATE](https://github.com/nepalez/query_builder/wiki/TRUNCATE)
 * [UPDATE](https://github.com/nepalez/query_builder/wiki/UPDATE)
