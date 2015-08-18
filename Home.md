@@ -14,7 +14,7 @@
 * CREATE FUNCTION
 * [CREATE INDEX](https://github.com/nepalez/query_builder/wiki/CREATE-INDEX)
 * [CREATE KEYSPACE](https://github.com/nepalez/query_builder/wiki/CREATE-KEYSPACE)
-* CREATE ROLE
+* [CREATE ROLE](https://github.com/nepalez/query_builder/wiki/CREATE-ROLE)
 * [CREATE TABLE](https://github.com/nepalez/query_builder/wiki/CREATE-TABLE)
 * [CREATE TRIGGER](https://github.com/nepalez/query_builder/wiki/CREATE-TRIGGER)
 * [CREATE TYPE](https://github.com/nepalez/query_builder/wiki/CREATE-TYPE)
@@ -26,8 +26,8 @@
 * [DROP KEYSPACE](https://github.com/nepalez/query_builder/wiki/DROP-KEYSPACE)
 * [DROP ROLE](https://github.com/nepalez/query_builder/wiki/DROP-ROLE)
 * [DROP TABLE](https://github.com/nepalez/query_builder/wiki/DROP-TABLE)
-* [DROP TYPE](https://github.com/nepalez/query_builder/wiki/DROP-TYPE)
 * [DROP TRIGGER](https://github.com/nepalez/query_builder/wiki/DROP-TRIGGER)
+* [DROP TYPE](https://github.com/nepalez/query_builder/wiki/DROP-TYPE)
 * [DROP USER](https://github.com/nepalez/query_builder/wiki/DROP-USER)
 * GRANT PERMISSION
 * [INSERT](https://github.com/nepalez/query_builder/wiki/INSERT)
@@ -37,8 +37,8 @@
 * REVOKE PERMISSION
 * SELECT
 * [TRUNCATE](https://github.com/nepalez/query_builder/wiki/TRUNCATE)
-* [USE](https://github.com/nepalez/query_builder/wiki/USE)
 * [UPDATE](https://github.com/nepalez/query_builder/wiki/UPDATE)
+* [USE](https://github.com/nepalez/query_builder/wiki/USE)
 
 ## Supported Operators
 
