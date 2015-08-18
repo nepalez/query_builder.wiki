@@ -1,7 +1,7 @@
 ## Supported Statements
 
 * [ALTER KEYSPACE](https://github.com/nepalez/query_builder/wiki/ALTER-KEYSPACE)
-* ALTER ROLE
+* [ALTER ROLE](https://github.com/nepalez/query_builder/wiki/ALTER-ROLE)
 * ALTER TABLE
 * ALTER TYPE
 * [ALTER USER](https://github.com/nepalez/query_builder/wiki/ALTER-USER)

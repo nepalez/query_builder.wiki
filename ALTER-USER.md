@@ -20,9 +20,22 @@ statement.to_s
 ## Modifiers (Clauses)
 
 The statement supports modifiers:
+* `password(string)`
 * `superuser(true|false)`
 
 The modifiers can be applied many times at any order.
+
+### password
+
+Redefines the password:
+
+```ruby
+statement = user.alter(:foobar)
+  .password(:bazqux)
+
+statement.to_s
+# => "ALTER USER andrew WITH PASSWORD 'bazqux';"
+```
 
 ### superuser
 
