@@ -13,7 +13,7 @@
 * [ALTER USER](https://github.com/nepalez/query_builder/wiki/ALTER-USER)
 * BATCH
 * [CREATE AGGREGATE](https://github.com/nepalez/query_builder/wiki/CREATE-AGGREGATE)
-* CREATE FUNCTION
+* [CREATE FUNCTION](https://github.com/nepalez/query_builder/wiki/CREATE-FUNCTION)
 * [CREATE INDEX](https://github.com/nepalez/query_builder/wiki/CREATE-INDEX)
 * [CREATE KEYSPACE](https://github.com/nepalez/query_builder/wiki/CREATE-KEYSPACE)
 * [CREATE ROLE](https://github.com/nepalez/query_builder/wiki/CREATE-ROLE)
