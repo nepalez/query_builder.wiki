@@ -1,7 +1,5 @@
 Builds an ["ALTER TABLE ... WITH" CQL3 statement](http://docs.datastax.com/en/cql/3.3/cql/cql_reference/alter_table_r.html).
 
-See [ALTER TABLE](https://github.com/nepalez/query_builder/wiki/ALTER-TABLE) for queries that alters table columns.
-
 ## Context
 
 The statement can be built in a context of some **table**:

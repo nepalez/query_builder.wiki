@@ -1,9 +1,17 @@
 Builds a ["TRUNCATE" CQL3 statement](http://docs.datastax.com/en/cql/3.3/cql/cql_reference/truncate_r.html).
 
+## Context
+
+The statement can be built in a context of some **table**:
+
+```ruby
+table = QueryBuilder::CQL.keyspace(:wildlife).table(:species)
+```
+
 ## Basic Usage
 
 ```ruby
-statement = QueryBuilder::CQL.truncate(:species)
+statement = table.truncate
 
 statement.to_s
 # => "TRUNCATE species;"
@@ -11,17 +19,7 @@ statement.to_s
 
 ## Modifiers (Clauses)
 
-The statement supports modifiers:
-* `use(:keyspace)`
-
-### use
-
-```ruby
-statement = QueryBuilder::CQL.truncate(:species).use(:wildlife)
-
-statement.to_s
-# => "TRUNCATE wildlife.species;"
-```
+The statement doesn't supports modifiers
 
 ## Operators
 

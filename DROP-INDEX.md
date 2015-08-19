@@ -1,5 +1,7 @@
 Builds a ["DROP INDEX" CQL3 statement](http://docs.datastax.com/en/cql/3.3/cql/cql_reference/drop_index_r.html).
 
+## Context
+
 The statement can be built in a context of some **index**:
 
 ```ruby

@@ -1,5 +1,9 @@
 Builds a ["LIST USERS" CQL3 statement](http://docs.datastax.com/en/cql/3.3/cql/cql_reference/list_users_r.html).
 
+## Context
+
+The statement can be built in a **root** context (`QueryBuilder::CQL`).
+
 ## Basic Usage
 
 ```ruby
