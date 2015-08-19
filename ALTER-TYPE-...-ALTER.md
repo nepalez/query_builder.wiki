@@ -2,16 +2,16 @@ Builds an ["ALTER TYPE ... ALTER" CQL3 statement](http://docs.datastax.com/en/cq
 
 ## Context
 
-The statement(s) can be built in a context of some **type**:
+The statement(s) can be built in a context of some **field**:
 
 ```ruby
-type = QueryBuilder::CQL.keyspace(:wildlife).type(:species)
+field = QueryBuilder::CQL.keyspace(:wildlife).type(:species).field(:weight)
 ```
 
 ## Basic Usage
 
 ```ruby
-statement = type.alter(:weight, :int)
+statement = field.alter(:int)
 
 statement.to_s
 # => "ALTER TYPE wildlife.species ALTER weight TYPE int;"
@@ -20,7 +20,7 @@ statement.to_s
 Use operators `cql_frozen` for setting frozen type (notice round brackets):
 
 ```ruby
-statement = type.alter(:weight, cql_frozen(:int))
+statement = field.alter(cql_frozen(:int))
 
 statement.to_s
 # => "ALTER TYPE wildlife.species ALTER weight TYPE FROZEN <int>;"
@@ -29,7 +29,7 @@ statement.to_s
 Use operators `cql_list`, `cql_set`, `cql_map` for setting CQL collection type (notice round brackets):
 
 ```ruby
-statement = type.alter(:weight, cql_map(:int, :int))
+statement = field.alter(cql_map(:int, :int))
 
 statement.to_s
 # => "ALTER TYPE wildlife.species ALTER weight TYPE MAP<int, int>;"

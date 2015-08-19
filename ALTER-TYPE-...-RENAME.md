@@ -2,16 +2,16 @@ Builds an ["ALTER TYPE ... RENAME" CQL3 statement](http://docs.datastax.com/en/c
 
 ## Context
 
-The statement(s) can be built in a context of some **type**:
+The statement(s) can be built in a context of some **field**:
 
 ```ruby
-type = QueryBuilder::CQL.keyspace(:wildlife).type(:species)
+field = QueryBuilder::CQL.keyspace(:wildlife).type(:species).field(:weight)
 ```
 
 ## Basic Usage
 
 ```ruby
-statement = type.rename(:weight, :body_weight)
+statement = field.rename(:body_weight)
 
 statement.to_s
 # => "ALTER TYPE wildlife.species RENAME weight TO body_weight;"

@@ -2,16 +2,16 @@ Builds an ["ALTER TYPE ... ADD" CQL3 statement](http://docs.datastax.com/en/cql/
 
 ## Context
 
-The statement(s) can be built in a context of some **type**:
+The statement(s) can be built in a context of some **field**:
 
 ```ruby
-type = QueryBuilder::CQL.keyspace(:wildlife).type(:species)
+type = QueryBuilder::CQL.keyspace(:wildlife).type(:species).field(:weight)
 ```
 
 ## Basic Usage
 
 ```ruby
-statement = type.add(:weight, :int)
+statement = field.add(:int)
 
 statement.to_s
 # => "ALTER TYPE wildlife.species ADD weight int;"
@@ -20,7 +20,7 @@ statement.to_s
 Use operators `cql_frozen` for adding frozen type (notice round brackets):
 
 ```ruby
-statement = type.add(:weight, cql_frozen(:int))
+statement = field.add(cql_frozen(:int))
 
 statement.to_s
 # => "ALTER TYPE wildlife.species ADD weight FROZEN <int>;"
@@ -29,7 +29,7 @@ statement.to_s
 Use operators `cql_list`, `cql_set`, `cql_map` for adding CQL collection type (notice round brackets):
 
 ```ruby
-statement = type.add(:weight, cql_map(:int, :int))
+statement = field.add(cql_map(:int, :int))
 
 statement.to_s
 # => "ALTER TYPE wildlife.species ADD weight MAP<int, int>;"
