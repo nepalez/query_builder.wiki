@@ -7,7 +7,9 @@
 * [ALTER TABLE ... DROP](https://github.com/nepalez/query_builder/wiki/ALTER-TABLE-...-DROP)
 * [ALTER TABLE ... RENAME](https://github.com/nepalez/query_builder/wiki/ALTER-TABLE-...-RENAME)
 * [ALTER TABLE ... WITH](https://github.com/nepalez/query_builder/wiki/ALTER-TABLE-...-WITH)
-* ALTER TYPE
+* [ALTER TYPE ... ADD](https://github.com/nepalez/query_builder/wiki/ALTER-TYPE-...-ADD)
+* [ALTER TYPE ... ALTER](https://github.com/nepalez/query_builder/wiki/ALTER-TYPE-...-ALTER)
+* ALTER TYPE ... RENAME
 * [ALTER USER](https://github.com/nepalez/query_builder/wiki/ALTER-USER)
 * BATCH
 * CREATE AGGREGATE
