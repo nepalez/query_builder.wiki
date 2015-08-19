@@ -29,7 +29,7 @@ When the permission is defined without name, it corresponds to ALL PERMISSIONS.
 
 ## Basic Usage
 
-The statement is built depending from the context and name of the permission. The argument of `revoke_from` can be the name of user, or role:
+The statement is built depending on context and name of the permission. The argument of `revoke_from` can be the name of user, or role:
 
 ```ruby
 statement = QueryBuilder::CQL.permission.revoke_from(:admin)

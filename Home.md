@@ -33,7 +33,7 @@
 * [DROP USER](https://github.com/nepalez/query_builder/wiki/DROP-USER)
 * [GRANT](https://github.com/nepalez/query_builder/wiki/GRANT)
 * [INSERT](https://github.com/nepalez/query_builder/wiki/INSERT)
-* LIST PERMISSIONS
+* [LIST PERMISSIONS](https://github.com/nepalez/query_builder/wiki/LIST-PERMISSIONS)
 * [LIST ROLES](https://github.com/nepalez/query_builder/wiki/LIST-ROLES)
 * [LIST USERS](https://github.com/nepalez/query_builder/wiki/LIST-USERS)
 * [REVOKE](https://github.com/nepalez/query_builder/wiki/REVOKE)
