@@ -1,4 +1,4 @@
-Builds an ["ALTER TYPE ... ALTER" CQL3 statement](http://docs.datastax.com/en/cql/3.3/cql/cql_reference/alter_type_r.html).
+Builds an ["ALTER TYPE ... ALTER" CQL3 statement](http://docs.datastax.com/en/cql/3.3/cql/cql_reference/cqlRefAlterType.html).
 
 ## Context
 
