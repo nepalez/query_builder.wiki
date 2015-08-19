@@ -39,10 +39,6 @@ statement.to_s
 
 The statement doesn't supports modifiers.
 
-## Modifiers (Clauses)
-
-The statement doesn't supports modifiers.
-
 ## Operators
 
 The statement uses operators:
