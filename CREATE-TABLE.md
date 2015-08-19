@@ -133,4 +133,5 @@ The statement uses operators:
 * `cql_list`
 * `cql_set`
 * `cql_map`
+* `cql_tuple`
 * `cql_composed`

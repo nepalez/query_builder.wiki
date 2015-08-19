@@ -69,3 +69,4 @@ The statement uses operators in the `add` type definition:
 * `cql_list`
 * `cql_set`
 * `cql_map`
+* `cql_tuple`

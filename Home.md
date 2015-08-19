@@ -12,7 +12,7 @@
 * [ALTER TYPE ... RENAME](https://github.com/nepalez/query_builder/wiki/ALTER-TYPE-...-RENAME)
 * [ALTER USER](https://github.com/nepalez/query_builder/wiki/ALTER-USER)
 * BATCH
-* CREATE AGGREGATE
+* [CREATE AGGREGATE](https://github.com/nepalez/query_builder/wiki/CREATE-AGGREGATE)
 * CREATE FUNCTION
 * [CREATE INDEX](https://github.com/nepalez/query_builder/wiki/CREATE-INDEX)
 * [CREATE KEYSPACE](https://github.com/nepalez/query_builder/wiki/CREATE-KEYSPACE)
@@ -48,7 +48,6 @@
 * cql_dec
 * cql_element
 * cql_frozen
-* cql_qt
 * cql_gte
 * cql_in
 * cql_inc
@@ -56,5 +55,6 @@
 * cql_lt
 * cql_lte
 * cql_map
+* cql_qt
 * cql_set
 * cql_tuple
