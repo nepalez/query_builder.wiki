@@ -21,7 +21,7 @@ statement.to_s
 
 The statement supports modifiers:
 * `if_not_exists`
-* `column(name, type, static: false)`
+* `add(name, type, static: false)`
 * `primary_key(*columns)`
 * `with(options)`
 * `clustering_order(column_name, order = :asc)`
@@ -39,13 +39,13 @@ statement.to_s
 # => "CREATE TABLE IF NOT EXISTS wildlife.species ();"
 ```
 
-### column
+### add
 
 ```ruby
 statement = table.create
-  .column(:name, cql_frozen[:text])
-  .column(:number, :int)
-  .column(:version, :int, static: true)
+  .add(:name, cql_frozen[:text])
+  .add(:number, :int)
+  .add(:version, :int, static: true)
 
 statement.to_s
 # => "CREATE TABLE wildlife.species (name FROZEN <text>, number int, version int STATIC);"
@@ -57,7 +57,7 @@ Use operators:
 
 ```ruby
 statement = table.create
-  .column(:families, cql_set[:text])
+  .add(:families, cql_set[:text])
 
 statement.to_s
 # => "CREATE TABLE wildlife.species (families SET<text>);"
@@ -67,9 +67,9 @@ statement.to_s
 
 ```ruby
 statement = table.create
-  .column(:name, :text)
-  .column(:family, :text)
-  .column(:count, :int)
+  .add(:name, :text)
+  .add(:family, :text)
+  .add(:count, :int)
   .primary_key(:name, :family)
 
 statement.to_s
@@ -129,8 +129,8 @@ statement.to_s
 ## Operators
 
 The statement uses operators:
-* `cql_frozen` in the `column` type definition
-* `cql_list` in the `column` type definition
-* `cql_set` in the `column` type definition
-* `cql_map` in the `column` type definition
-* `cql_composed` in the `primary_key` partition definition
+* `cql_frozen`
+* `cql_list`
+* `cql_set`
+* `cql_map`
+* `cql_composed`
