@@ -43,7 +43,7 @@ The modifiers can be applied many times at any order.
 
 ### add
 
-Adds additional columns to the index
+Adds a column to the index
 
 ```ruby
 statement = index.create(:id)
