@@ -26,7 +26,7 @@
 * [ALTER TYPE ... ALTER](https://github.com/nepalez/query_builder/wiki/ALTER-TYPE-...-ALTER)
 * [ALTER TYPE ... RENAME](https://github.com/nepalez/query_builder/wiki/ALTER-TYPE-...-RENAME)
 * [ALTER USER](https://github.com/nepalez/query_builder/wiki/ALTER-USER)
-* BATCH
+* [BATCH](https://github.com/nepalez/query_builder/wiki/BATCH)
 * [CREATE AGGREGATE](https://github.com/nepalez/query_builder/wiki/CREATE-AGGREGATE)
 * [CREATE FUNCTION](https://github.com/nepalez/query_builder/wiki/CREATE-FUNCTION)
 * [CREATE INDEX](https://github.com/nepalez/query_builder/wiki/CREATE-INDEX)
