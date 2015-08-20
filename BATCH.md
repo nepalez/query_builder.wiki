@@ -12,8 +12,8 @@ root = QueryBuilder::CQL
 
 ```ruby
 statement = root.batch
-  << keyspaces(:wildlife).table(:species).delete(:areas)
-  << keyspaces(:wildlife).table(:areas).insert(id: 1, name: :forest)
+  .add(keyspaces(:wildlife).table(:species).delete(:areas))
+  .add(keyspaces(:wildlife).table(:areas).insert(id: 1, name: :forest))
 
 statement.to_s
 # => "BEGIN BATCH DELETE areas FROM wildlife.species; INSERT INTO wildlife.areas (id, name) VALUES (1, 'forest'); APPLY BATCH;"
