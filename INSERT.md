@@ -72,11 +72,8 @@ statement.to_s
 ## Operators
 
 The statement uses operators:
-* `cql_element` in `insert`, `if` and `where` modifiers
-* `cql_inc` in `insert` modifier
-* `cql_dec` in `insert` modifier
-* `cql_in` in `where` or `if` modifiers
-* `cql_lt` in `where` or `if` modifiers
-* `cql_gt` in `where` or `if` modifiers
-* `cql_lte` in `where` or `if` modifiers
-* `cql_gte` in `where` or `if` modifiers
+* `cql_element`
+* `cql_gt`
+* `cql_gte`
+* `cql_lt`
+* `cql_lte`

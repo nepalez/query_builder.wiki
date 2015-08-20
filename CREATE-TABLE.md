@@ -76,11 +76,11 @@ statement.to_s
 # => "CREATE TABLE wildlife.species (name text, family text, count int, PRIMARY KEY (name, family));"
 ```
 
-Use the `cql_composed[*columns]` to create composed partition key (notice square brackets):
+Use the `cql_composite[*columns]` to create composed partition key (notice square brackets):
 
 ```ruby
 statement = table.create
-  .primary_key(cql_composed[:name, :family], :place)
+  .primary_key(cql_composite[:name, :family], :place)
 
 statement.to_s
 # => "CREATE TABLE wildlife.species (PRIMARY KEY ((name, family), place));"
@@ -134,4 +134,4 @@ The statement uses operators:
 * `cql_set`
 * `cql_map`
 * `cql_tuple`
-* `cql_composed`
+* `cql_composite`

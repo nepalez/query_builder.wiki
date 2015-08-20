@@ -80,7 +80,7 @@ statement.to_s
 # => "UPDATE wildlife.species SET name = 'tiger' WHERE name = 'cat' AND area IN ('jungle', 'forest') AND weight >= 5;"
 ```
 
-Use operators `cql_in`, `cql_lt`, `cql_gt`, `cql_lte`, `cql_gte` in the clause (notice round brackets).
+Use operators `cql_lt`, `cql_gt`, `cql_lte`, `cql_gte` in the clause (notice round brackets).
 
 Use operator `cql_element` just like in `update` modifier.
 
@@ -109,11 +109,10 @@ statement.to_s
 ## Operators
 
 The statement uses operators:
-* `cql_element` in `update`, `if` and `where` modifiers
-* `cql_inc` in `update` modifier
-* `cql_dec` in `update` modifier
-* `cql_in` in `where` or `if` modifiers
-* `cql_lt` in `where` or `if` modifiers
-* `cql_gt` in `where` or `if` modifiers
-* `cql_lte` in `where` or `if` modifiers
-* `cql_gte` in `where` or `if` modifiers
+* `cql_dec`
+* `cql_element`
+* `cql_gt`
+* `cql_gte`
+* `cql_inc`
+* `cql_lt`
+* `cql_lte`

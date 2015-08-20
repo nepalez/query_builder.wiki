@@ -1,4 +1,19 @@
-## Supported Statements
+## Contexts
+
+* aggregate
+* column
+* field
+* function
+* index
+* keyspace
+* permission
+* role
+* table
+* trigger
+* type
+* user
+
+## Statements
 
 * [ALTER KEYSPACE](https://github.com/nepalez/query_builder/wiki/ALTER-KEYSPACE)
 * [ALTER ROLE](https://github.com/nepalez/query_builder/wiki/ALTER-ROLE)
@@ -37,24 +52,32 @@
 * [LIST ROLES](https://github.com/nepalez/query_builder/wiki/LIST-ROLES)
 * [LIST USERS](https://github.com/nepalez/query_builder/wiki/LIST-USERS)
 * [REVOKE](https://github.com/nepalez/query_builder/wiki/REVOKE)
-* SELECT
+* [SELECT](https://github.com/nepalez/query_builder/wiki/SELECT)
 * [TRUNCATE](https://github.com/nepalez/query_builder/wiki/TRUNCATE)
 * [UPDATE](https://github.com/nepalez/query_builder/wiki/UPDATE)
 * [USE](https://github.com/nepalez/query_builder/wiki/USE)
 
-## Supported Operators
+## Operators
 
 * cql_composite
 * cql_dec
 * cql_element
+* cql_entries
 * cql_frozen
+* cql_full
+* cql_gt
 * cql_gte
 * cql_in
 * cql_inc
+* cql_keys
 * cql_list
 * cql_lt
 * cql_lte
 * cql_map
-* cql_qt
 * cql_set
+* cql_token
+* cql_token_value
+* cql_ttl
 * cql_tuple
+* cql_tuple_value
+* cql_writetime
